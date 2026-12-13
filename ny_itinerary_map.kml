@@ -1,0 +1,1291 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>New York Itinerary</name>
+    <description>26 Dec 2026 – 5 Jan 2027. Pins show the order of the main stops. Lines show stop order and may include optional stops. Use the itinerary and the transport notes for walking and subway directions.</description>
+    <Style id="pin-sight-7">
+      <IconStyle>
+        <color>ff865a2e</color>
+        <scale>1.15</scale>
+        <Icon>
+          <href>https://maps.google.com/mapfiles/kml/paddle/7.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="pin-mass-5">
+      <IconStyle>
+        <color>ff242486</color>
+        <scale>1.15</scale>
+        <Icon>
+          <href>https://maps.google.com/mapfiles/kml/paddle/5.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="pin-mass-6">
+      <IconStyle>
+        <color>ff242486</color>
+        <scale>1.15</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/6.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="pin-mass-3">
+      <IconStyle>
+        <color>ff242486</color>
+        <scale>1.15</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/3.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="pin-food-1">
+      <IconStyle>
+        <color>ff1c62b6</color>
+        <scale>1.15</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/1.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="pin-hotel-9">
+      <IconStyle>
+        <color>ff650d0d</color>
+        <scale>1.15</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/9.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="pin-show-8">
+      <IconStyle>
+        <color>ff8a2d65</color>
+        <scale>1.15</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/8.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="pin-mass-4">
+      <IconStyle>
+        <color>ff242486</color>
+        <scale>1.15</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/4.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="pin-flight-7">
+      <IconStyle>
+        <color>ff9e6820</color>
+        <scale>1.15</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/7.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="pin-food-6">
+      <IconStyle>
+        <color>ff1c62b6</color>
+        <scale>1.15</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/6.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="pin-hotel-10">
+      <IconStyle>
+        <color>ff650d0d</color>
+        <scale>1.15</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/10.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="pin-show-9">
+      <IconStyle>
+        <color>ff8a2d65</color>
+        <scale>1.15</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/9.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="pin-food-8">
+      <IconStyle>
+        <color>ff1c62b6</color>
+        <scale>1.15</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/8.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="pin-food-7">
+      <IconStyle>
+        <color>ff1c62b6</color>
+        <scale>1.15</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/7.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="pin-flight-1">
+      <IconStyle>
+        <color>ff9e6820</color>
+        <scale>1.15</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/1.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="pin-flight-6">
+      <IconStyle>
+        <color>ff9e6820</color>
+        <scale>1.15</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/6.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="pin-food-3">
+      <IconStyle>
+        <color>ff1c62b6</color>
+        <scale>1.15</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/3.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="pin-food-4">
+      <IconStyle>
+        <color>ff1c62b6</color>
+        <scale>1.15</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/4.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="pin-food-5">
+      <IconStyle>
+        <color>ff1c62b6</color>
+        <scale>1.15</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/5.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="pin-hotel-1">
+      <IconStyle>
+        <color>ff650d0d</color>
+        <scale>1.15</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/1.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="pin-hotel-2">
+      <IconStyle>
+        <color>ff650d0d</color>
+        <scale>1.15</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/2.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="pin-hotel-5">
+      <IconStyle>
+        <color>ff650d0d</color>
+        <scale>1.15</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/5.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="pin-hotel-6">
+      <IconStyle>
+        <color>ff650d0d</color>
+        <scale>1.15</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/6.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="pin-hotel-7">
+      <IconStyle>
+        <color>ff650d0d</color>
+        <scale>1.15</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/7.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="pin-hotel-8">
+      <IconStyle>
+        <color>ff650d0d</color>
+        <scale>1.15</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/8.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="pin-mass-2">
+      <IconStyle>
+        <color>ff242486</color>
+        <scale>1.15</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/2.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="pin-show-4">
+      <IconStyle>
+        <color>ff8a2d65</color>
+        <scale>1.15</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/4.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="pin-show-5">
+      <IconStyle>
+        <color>ff8a2d65</color>
+        <scale>1.15</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/5.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="pin-show-6">
+      <IconStyle>
+        <color>ff8a2d65</color>
+        <scale>1.15</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/6.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="pin-show-7">
+      <IconStyle>
+        <color>ff8a2d65</color>
+        <scale>1.15</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/7.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="pin-sight-2">
+      <IconStyle>
+        <color>ff865a2e</color>
+        <scale>1.15</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/2.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="pin-sight-3">
+      <IconStyle>
+        <color>ff865a2e</color>
+        <scale>1.15</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/3.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="pin-sight-4">
+      <IconStyle>
+        <color>ff865a2e</color>
+        <scale>1.15</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/4.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="pin-sight-5">
+      <IconStyle>
+        <color>ff865a2e</color>
+        <scale>1.15</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/5.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="pin-sight-6">
+      <IconStyle>
+        <color>ff865a2e</color>
+        <scale>1.15</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/6.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="line-route">
+      <LineStyle>
+        <color>ff9a9488</color>
+        <width>2</width>
+      </LineStyle>
+    </Style>
+    <Folder>
+      <name>Day 1 — Outbound Flights &amp; Arrival</name>
+      <description>Saturday 26 December 2026 — stops in visiting order
+
+Transport
+Connection | Heathrow T4 to T3 | 5h10m layover | Through-connection: purple Flight Connections signs and free airside bus to T3, then security. Self-connection: reclaim bags if required; free inter-terminal rail to Terminals 2/3 and walk to T3. December 26 rail service may be limited: check holiday notices and use the signed alternative. Confirm ticket/baggage arrangements first | Free transfer
+
+After immigration &amp; bags | AirTrain to Howard Beach; Manhattan-bound A to Canal St | Allow 75–100 min | At T8 follow AirTrain signs; board HOWARD BEACH, not Jamaica. At Howard Beach pay AirTrain, then enter subway separately; take the A toward Manhattan/Inwood–207 St. Exit Canal St at Sixth Ave/West Broadway; walk 2–4 min to 370 Canal St. Canal St has stairs; full fare/payment guide at the back | $41.75 for all five</description>
+      <Placemark>
+        <name>1. 18:45 JFK Airport</name>
+        <description>Stop 1 · Sat 26 Dec 2026 &amp;#183; 18:45&lt;br/&gt;&lt;b&gt;Flight&lt;/b&gt;&lt;br/&gt;Arrive Terminal 8, clear immigration &amp;amp; customs.</description>
+        <styleUrl>#pin-flight-1</styleUrl>
+        <Point>
+          <coordinates>-73.7781,40.6413,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>2. Around 21:00–22:30 Sheraton Tribeca</name>
+        <description>AirTrain to Howard Beach, then Manhattan-bound A to Canal St; walk 2–4 min. $41.75 group total. Arrival varies with immigration and baggage. Canal St requires stairs.</description>
+        <styleUrl>#pin-hotel-2</styleUrl>
+        <Point>
+          <coordinates>-74.0042500,40.7211500,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Day 1 — schematic order via Howard Beach (not track geometry)</name>
+        <styleUrl>#line-route</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>-73.7900,40.6460,0 -73.8303,40.6605,0 -74.0053,40.7209,0 -74.0042500,40.7211500,0</coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Day 2 — Rockefeller Center, Cathedral Mass &amp; Rockettes</name>
+      <description>Sunday 27 December 2026 — stops in visiting order
+
+Transport
+08:40 | Canal St A/C/E: uptown E to 5 Av/53 St; walk to Top of the Rock | ~35–45 min | Take a Queens/Jamaica Center-bound E from Canal at Sixth Avenue. Exit at Fifth Avenue, walk south to West 50th Street, turn right and continue toward Sixth Avenue. | $3 each
+
+12:35 | Walk to St. Patrick's Cathedral | ~5–10 min | Fifth Avenue between 50th and 51st Streets. Aim to be seated by 12:45.
+
+17:40 | Walk to Radio City Music Hall | ~5–10 min | 1260 Sixth Avenue. Aim to arrive by 18:00 for security and seating.
+
+After show | Walk to 5 Av/53 St; downtown E to Canal St; hotel | ~35–45 min | Walk about 8–12 min to the station and take a World Trade Center-bound E. Exit Canal at Sixth Avenue/West Broadway. | $3 each</description>
+      <Placemark>
+        <name>1. 08:40 Sheraton Tribeca departure</name>
+        <description>See the itinerary for details.</description>
+        <styleUrl>#pin-hotel-1</styleUrl>
+        <Point>
+          <coordinates>-74.0042500,40.7211500,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>2. 09:30 arrival / 10:00 Top of the Rock</name>
+        <description>50 West 50th Street, between Fifth and Sixth Avenues.</description>
+        <styleUrl>#pin-sight-2</styleUrl>
+        <Point>
+          <coordinates>-73.97930,40.75928,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>3. 11:00 Rockefeller Center plaza</name>
+        <description>Tree, plaza and rink views.</description>
+        <styleUrl>#pin-sight-3</styleUrl>
+        <Point>
+          <coordinates>-73.9787,40.7587,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>4. 12:00 Quick lunch — Ace's Pizza or Alidoro</name>
+        <description>Both options are on the Rink Level.</description>
+        <styleUrl>#pin-food-4</styleUrl>
+        <Point>
+          <coordinates>-73.9787,40.7587,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>5. 13:00 Mass at St. Patrick's Cathedral</name>
+        <description>Aim to be seated by 12:45.</description>
+        <styleUrl>#pin-mass-5</styleUrl>
+        <Point>
+          <coordinates>-73.9750,40.7585,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>6. 14:00 Fifth Avenue holiday windows</name>
+        <description>See the itinerary for details.</description>
+        <styleUrl>#pin-sight-6</styleUrl>
+        <Point>
+          <coordinates>-73.9764,40.7586,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>7. 16:55 Early dinner near Radio City</name>
+        <description>Approximate area.</description>
+        <styleUrl>#pin-food-7</styleUrl>
+        <Point>
+          <coordinates>-73.9787,40.7587,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>8. 18:00 arrival / 19:00 Rockettes</name>
+        <description>Radio City Music Hall, 1260 Sixth Avenue. 90 minutes. Tickets to buy.</description>
+        <styleUrl>#pin-show-8</styleUrl>
+        <Point>
+          <coordinates>-73.9799,40.7600,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>9. After the show: Sheraton Tribeca</name>
+        <description>See the itinerary for details.</description>
+        <styleUrl>#pin-hotel-9</styleUrl>
+        <Point>
+          <coordinates>-74.0042500,40.7211500,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Day 2 — schematic stop order (not navigation)</name>
+        <styleUrl>#line-route</styleUrl>
+        <LineString>
+          <coordinates>-74.0042500,40.7211500,0 -73.97930,40.75928,0 -73.9787,40.7587,0 -73.9787,40.7587,0 -73.9750,40.7585,0 -73.9764,40.7586,0 -73.9787,40.7587,0 -73.9799,40.7600,0 -74.0042500,40.7211500,0</coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Day 3 — Statue of Liberty, Ellis Island &amp; Wall Street</name>
+      <description>Monday 28 December 2026 — stops in visiting order
+
+Transport
+09:25 | Canal St on Varick St: downtown 1 to South Ferry; walk to screening | ~25–35 min | Use the separate 1 station at Canal/Varick. From South Ferry, walk to Castle Clinton in Battery Park. Walking all the way takes about 35–45 min and also works with a 09:25 departure. | $3 each / walk free
+
+15:00–15:30 target | Join the Ellis Island ferry queue for Battery Park | Allow 30–60 min incl. wait | Follow New York / Battery Park signs. Aim to be back around 16:00–16:30, depending on the queue. | Included in ferry ticket
+
+After dinner | Walk from Stone Street to Sheraton Tribeca | ~25–35 min | Head north toward Church St/West Broadway and Canal St. If cold or tired: walk to Rector St 1, take uptown 1 to Canal/Varick, then walk to hotel ($3 each; roughly 20–30 min total) | Free</description>
+      <Placemark>
+        <name>1. 09:25 Sheraton Tribeca departure</name>
+        <description>See the itinerary for details.</description>
+        <styleUrl>#pin-hotel-1</styleUrl>
+        <Point>
+          <coordinates>-74.0042500,40.7211500,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>2. 10:15 queue / 11:15 security entry at Battery Park</name>
+        <description>Castle Clinton for Statue City Cruises.</description>
+        <styleUrl>#pin-sight-2</styleUrl>
+        <Point>
+          <coordinates>-74.0168,40.7035,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>3. Liberty Island</name>
+        <description>See the itinerary for details.</description>
+        <styleUrl>#pin-sight-3</styleUrl>
+        <Point>
+          <coordinates>-74.0445,40.6893,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>4. Ellis Island and return ferry queue</name>
+        <description>Target the queue at 15:00–15:30; return to Battery Park.</description>
+        <styleUrl>#pin-sight-4</styleUrl>
+        <Point>
+          <coordinates>-74.0395,40.6995,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>5. Return to Battery Park, then Bowling Green</name>
+        <description>Shorten this stop if the ferry runs late.</description>
+        <styleUrl>#pin-sight-5</styleUrl>
+        <Point>
+          <coordinates>-74.0135,40.7047,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>6. Historic Stone Street</name>
+        <description>See the itinerary for details.</description>
+        <styleUrl>#pin-sight-6</styleUrl>
+        <Point>
+          <coordinates>-74.01042,40.70427,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>7. Wall Street, Federal Hall and Trinity Church</name>
+        <description>See the itinerary for details.</description>
+        <styleUrl>#pin-sight-7</styleUrl>
+        <Point>
+          <coordinates>-74.0114,40.7073,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>8. 17:50 Dinner on Stone Street</name>
+        <description>Dinner in Tribeca is a fallback.</description>
+        <styleUrl>#pin-food-8</styleUrl>
+        <Point>
+          <coordinates>-74.01042,40.70427,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>9. After dinner: Sheraton Tribeca</name>
+        <description>See the itinerary for details.</description>
+        <styleUrl>#pin-hotel-9</styleUrl>
+        <Point>
+          <coordinates>-74.0042500,40.7211500,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Day 3 — schematic stop order (not navigation)</name>
+        <styleUrl>#line-route</styleUrl>
+        <LineString>
+          <coordinates>-74.0042500,40.7211500,0 -74.0168,40.7035,0 -74.0445,40.6893,0 -74.0395,40.6995,0 -74.0135,40.7047,0 -74.01042,40.70427,0 -74.0114,40.7073,0 -74.01042,40.70427,0 -74.0042500,40.7211500,0</coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Day 4 — Brooklyn Bridge, DUMBO &amp; Dyker Heights</name>
+      <description>Tuesday 29 December 2026 — stops in visiting order
+
+Transport
+09:00 | Walk to Brooklyn Bridge pedestrian entrance at City Hall | ~20–25 min | Walk south/east via Church St and Chambers St to Centre St/Park Row. Follow pedestrian-ramp signs; do not enter vehicle approaches | Free
+
+Around 10:10 | Brooklyn Bridge pedestrian exit to DUMBO | ~10–15 min | Use the Washington St/Prospect St pedestrian stairs toward DUMBO; allow more time if continuing to the ramp exit | Free
+
+15:45 | Walk to Court St R; Bay Ridge-bound R to 86 St | ~55–65 min | Walk 15–20 min toward Court/Montague St, then allow waiting plus about 35–40 min on R. From eastern DUMBO, Jay St–MetroTech R is an alternative; use the nearer entrance on the day | $3 each total
+
+After subway | Walk from 86 St / Fourth Ave to Dyker Heights lights | ~25–30 min | Walk east along 86th St toward 11th–13th Avenues, then north toward 83rd–84th Streets; budget 80–95 min from DUMBO in total. No subway stop is in the centre of the lights | Free
+
+Around 19:15 | Walk to 79 St D; Manhattan-bound D to W 4 St, then downtown A/C/E to Canal St | ~75–95 min | From the central displays, walk about 20–25 min east toward 79 St/New Utrecht Ave. Take BRONX/NORWOOD-bound D (express sections avoid much of the long all-local R ride). At W 4 St follow signs to any downtown A/C/E, all of which serve Canal St. Simpler backup: 86 St R direct to Canal/Broadway, then 10–12 min walk west | $3 each total</description>
+      <Placemark>
+        <name>1. 09:00 Sheraton Tribeca departure</name>
+        <description>See the itinerary for details.</description>
+        <styleUrl>#pin-hotel-1</styleUrl>
+        <Point>
+          <coordinates>-74.0042500,40.7211500,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>2. 09:25 Brooklyn Bridge crossing</name>
+        <description>See the itinerary for details.</description>
+        <styleUrl>#pin-sight-2</styleUrl>
+        <Point>
+          <coordinates>-73.9969,40.7061,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>3. 10:30 DUMBO and Brooklyn Bridge Park</name>
+        <description>See the itinerary for details.</description>
+        <styleUrl>#pin-sight-3</styleUrl>
+        <Point>
+          <coordinates>-73.9967,40.7024,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>4. 12:15 Time Out Market walk-through</name>
+        <description>55 Water Street. Indoor browsing and a warm break.</description>
+        <styleUrl>#pin-sight-4</styleUrl>
+        <Point>
+          <coordinates>-73.99189,40.70360,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>5. 15:00 Juliana's Pizza</name>
+        <description>19 Old Fulton Street. Queue around 14:30.</description>
+        <styleUrl>#pin-food-5</styleUrl>
+        <Point>
+          <coordinates>-73.9935,40.7028,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>6. 17:15 Dyker Heights lights</name>
+        <description>See the itinerary for details.</description>
+        <styleUrl>#pin-sight-6</styleUrl>
+        <Point>
+          <coordinates>-74.009,40.618,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>7. Around 20:30–20:50 Sheraton Tribeca</name>
+        <description>See the itinerary for details.</description>
+        <styleUrl>#pin-hotel-7</styleUrl>
+        <Point>
+          <coordinates>-74.0042500,40.7211500,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Day 4 — Brooklyn Bridge, DUMBO &amp; Dyker Heights route (in order)</name>
+        <styleUrl>#line-route</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>-74.0042500,40.7211500,0 -73.9969,40.7061,0 -73.9967,40.7024,0 -73.99189,40.70360,0 -73.9935,40.7028,0 -74.009,40.618,0 -74.0042500,40.7211500,0</coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Day 5 — Natural History, Optional Zoo &amp; Century 21</name>
+      <description>Wednesday 30 December 2026 — stops in visiting order
+
+Transport
+08:40 | Canal St A/C/E: uptown C to 81 St; walk to the museum | ~35–45 min | Take a 168 St-bound C. Allow time to walk from the station to the entrance and arrive by 09:30. | $3 each
+
+14:00 if visiting the zoo | Walk through Central Park to the zoo | ~35–45 min | Head to Fifth Avenue at East 64th Street. Cold-weather alternative: eastbound M79, then walk south. | Free
+
+16:00 from zoo / earlier if skipped | Subway to Century 21 near the World Trade Center | ~35–50 min | From the zoo, walk to 5 Av/59 St and take a downtown R to Cortlandt St. If skipping the zoo, take a downtown C from 81 St to Chambers St and walk. | $3 each
+
+After shopping | Walk to Sheraton Tribeca | ~15–20 min | Head north via Church Street and west along Canal Street. | Free</description>
+      <Placemark>
+        <name>1. 08:40 Sheraton Tribeca departure</name>
+        <description>See the itinerary for details.</description>
+        <styleUrl>#pin-hotel-1</styleUrl>
+        <Point>
+          <coordinates>-74.0042500,40.7211500,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>2. 09:30 arrival / 10:00 Natural History Museum</name>
+        <description>Have the timed ticket ready.</description>
+        <styleUrl>#pin-sight-2</styleUrl>
+        <Point>
+          <coordinates>-73.974,40.7813,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>3. 13:15 Lunch near the museum</name>
+        <description>Approximate area.</description>
+        <styleUrl>#pin-food-3</styleUrl>
+        <Point>
+          <coordinates>-73.974,40.7813,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>4. 14:45 Optional Central Park Zoo</name>
+        <description>Visit today or on Day 8. Buy a date-specific ticket if visiting.</description>
+        <styleUrl>#pin-sight-4</styleUrl>
+        <Point>
+          <coordinates>-73.9719,40.7679,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>5. Around 16:50 Century 21</name>
+        <description>22 Cortlandt Street. Can go earlier if skipping the zoo.</description>
+        <styleUrl>#pin-sight-5</styleUrl>
+        <Point>
+          <coordinates>-74.0112,40.7100,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>6. Evening: Sheraton Tribeca / dinner in Tribeca</name>
+        <description>See the itinerary for details.</description>
+        <styleUrl>#pin-hotel-6</styleUrl>
+        <Point>
+          <coordinates>-74.0042500,40.7211500,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Day 5 — schematic stop order (not navigation)</name>
+        <styleUrl>#line-route</styleUrl>
+        <LineString>
+          <coordinates>-74.0042500,40.7211500,0 -73.974,40.7813,0 -73.974,40.7813,0 -73.9719,40.7679,0 -74.0112,40.7100,0 -74.0042500,40.7211500,0</coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Day 6 — Grand Central, Empire State &amp; NYE Cruise</name>
+      <description>Thursday 31 December 2026 — stops in visiting order
+
+Transport
+08:45 | Walk to Canal/Lafayette; uptown 6 to Grand Central–42 St | ~35–45 min | The 6 is in the eastern Canal St complex, about 10–12 min from hotel. Take a BRONX/PELHAM BAY PARK-bound 6. This longer walk buys a direct ride and avoids a Midtown transfer | $3 each
+
+10:30 | Walk from Grand Central to Empire State visitor entrance | ~20–25 min | Walk south toward 34th St, then west toward Fifth Ave; visitor entrance is at 20 W 34th St. Walking is simpler than another subway ride | Free
+
+13:30 | Walk to Penn Station / Eighth Ave; downtown A/C/E to Canal St | ~30–40 min | Walk west along 34th St to Eighth Ave (about 10–15 min). Enter the A/C/E subway, not the LIRR platforms; any downtown A/C/E stops at Canal beside the hotel | $3 each
+
+19:00 | Leave hotel for Pier 36 | ~35–45 min on foot | Head east along Canal Street, then toward Montgomery and South Streets. Pier 36 is at 299 South Street. Allow extra time for New Year's Eve crowds. | Free
+
+After docking | Walk from Pier 36 back to Sheraton Tribeca | ~35–45 min on foot | Allow extra time to disembark. A rideshare with room for all five is a backup. | Free</description>
+      <Placemark>
+        <name>1. 08:45 Sheraton Tribeca</name>
+        <description>Stop 1. Planning time only; see revised PDF for details. Venue pins without a booked address are approximate. Theatre pins are provisional until a show is chosen.</description>
+        <styleUrl>#pin-hotel-1</styleUrl>
+        <Point>
+          <coordinates>-74.0042500,40.7211500,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>2. 09:30 Grand Central Terminal</name>
+        <description>Stop 2. Planning time only; see revised PDF for details. Venue pins without a booked address are approximate. Theatre pins are provisional until a show is chosen.</description>
+        <styleUrl>#pin-sight-2</styleUrl>
+        <Point>
+          <coordinates>-73.9772,40.7527,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>3. 11:00 Empire State Building</name>
+        <description>Stop 3. Planning time only; see revised PDF for details. Venue pins without a booked address are approximate. Theatre pins are provisional until a show is chosen.</description>
+        <styleUrl>#pin-sight-3</styleUrl>
+        <Point>
+          <coordinates>-73.9857,40.7484,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>4. 12:30 Lunch near Empire State (venue TBC)</name>
+        <description>Stop 4. Planning time only; see revised PDF for details. Venue pins without a booked address are approximate. Theatre pins are provisional until a show is chosen.</description>
+        <styleUrl>#pin-sight-4</styleUrl>
+        <Point>
+          <coordinates>-73.9857,40.7484,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>5. 14:30 Sheraton Tribeca: rest before cruise</name>
+        <description>Stop 5. Planning time only; see revised PDF for details. Venue pins without a booked address are approximate. Theatre pins are provisional until a show is chosen.</description>
+        <styleUrl>#pin-hotel-5</styleUrl>
+        <Point>
+          <coordinates>-74.0042500,40.7211500,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>6. 20:30 boarding / 21:30 departure: Liberty Belle Yacht</name>
+        <description>Pier 36, 299 South Street. Returns at 00:30 on January 1.</description>
+        <styleUrl>#pin-show-6</styleUrl>
+        <Point>
+          <coordinates>-73.985238,40.709467,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>7. After docking: Sheraton Tribeca</name>
+        <description>Walk back from Pier 36.</description>
+        <styleUrl>#pin-hotel-7</styleUrl>
+        <Point>
+          <coordinates>-74.0042500,40.7211500,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Day 6 — schematic stop order (not navigation)</name>
+        <styleUrl>#line-route</styleUrl>
+        <LineString>
+          <coordinates>-74.0042500,40.7211500,0 -73.9772,40.7527,0 -73.9857,40.7484,0 -73.9857,40.7484,0 -74.0042500,40.7211500,0 -73.985238,40.709467,0 -74.0042500,40.7211500,0</coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Day 7 — Soho, St. Francis Mass &amp; Broadway</name>
+      <description>Friday 1 January 2027 — stops in visiting order
+
+Transport
+11:00 | Canal St A/C/E: uptown A/C/E to 34 St–Penn; St. Francis | ~25–40 min | Allow for walking from your Soho stop. Exit toward 33rd St/Eighth Ave; walk to 135 W 31st St (about 8–12 min). Any uptown A/C/E works; aim to arrive by 11:45 | $3 each
+
+Around 13:00 | Walk to Broadway Theatre at 1681 Broadway (West 53rd Street) | ~25–30 min | Walk north from St. Francis to Broadway and West 53rd Street. Be at the theatre by 13:30. If Mass runs late, take the uptown 1 from 34 St–Penn Station to 50 St.
+
+Before dinner | Walk to Hell's Kitchen | ~10–20 min | Restaurant to be chosen
+
+After dinner | Walk to 42 St–Port Authority; downtown A/C/E to Canal St | ~30–45 min | Choose the nearest entrance on Eighth Ave around 40th–44th St. Any downtown A/C/E works. From northern Hell's Kitchen, 50 St C/E may save walking | $3 each</description>
+      <Placemark>
+        <name>1. 09:45 Brunch in Tribeca / Soho</name>
+        <description>Planning time; restaurant and theatre positions approximate until booked. See itinerary PDF.</description>
+        <styleUrl>#pin-food-1</styleUrl>
+        <Point>
+          <coordinates>-74.0042500,40.7211500,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>2. 10:30 Soho browse</name>
+        <description>Short stroll if holiday shop openings are later.</description>
+        <styleUrl>#pin-sight-2</styleUrl>
+        <Point>
+          <coordinates>-74.0020,40.7245,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>3. 12:00 PROVISIONAL Mass: St. Francis of Assisi</name>
+        <description>135 West 31st Street. January 1, 2027 schedule unverified. Noon is based on regular weekday schedule and historical January 1, 2026 listing. Reconfirm before booking around it. https://stfrancisnyc.org/mass-times/</description>
+        <styleUrl>#pin-mass-3</styleUrl>
+        <Point>
+          <coordinates>-73.9902,40.7481,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>4. 13:30 arrival / 14:00–16:30 The Great Gatsby</name>
+        <description>Broadway Theatre, 1681 Broadway at West 53rd Street.</description>
+        <styleUrl>#pin-show-4</styleUrl>
+        <Point>
+          <coordinates>-73.983109,40.763252,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>5. 18:30 Dinner in Hell's Kitchen</name>
+        <description>Planning time; restaurant and theatre positions approximate until booked. See itinerary PDF.</description>
+        <styleUrl>#pin-food-5</styleUrl>
+        <Point>
+          <coordinates>-73.9900,40.7610,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>6. After dinner Sheraton Tribeca</name>
+        <description>Planning time; restaurant and theatre positions approximate until booked. See itinerary PDF.</description>
+        <styleUrl>#pin-hotel-6</styleUrl>
+        <Point>
+          <coordinates>-74.0042500,40.7211500,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Day 7 — schematic stop order (not navigation)</name>
+        <styleUrl>#line-route</styleUrl>
+        <LineString>
+          <coordinates>-74.0042500,40.7211500,0 -74.0020,40.7245,0 -73.9902,40.7481,0 -73.983109,40.763252,0 -73.9900,40.7610,0 -74.0042500,40.7211500,0</coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Day 8 — Met Highlights &amp; Central Park</name>
+      <description>Saturday 2 January 2027 — stops in visiting order
+
+Transport
+08:45 | Uptown C to 81 St; eastbound M79-SBS; walk to the Met | ~45–65 min | Start at Canal/Sixth Ave. At 81 St find the current eastbound M79 stop in the MTA app; ride across the park to Fifth Ave/E 79 St, then walk north 5–8 min to the Met. Tap the SAME personal card/device on the bus within two hours for the free transfer | $3 each incl. bus transfer
+
+13:15 | Walk from the Met south through Central Park | ~10–15 min | Follow park paths south toward the Mall and Bethesda Terrace. Cold-weather option: downtown M1/M2/M3/M4 on Fifth Ave to the southern end of the park ($3 each) | Free
+
+After browsing | 5 Av/59 St: downtown N or R to Canal/Broadway; hotel | ~35–50 min | Use whichever downtown N/R arrives first; both normally stop at Canal. Exit Broadway and walk west along Canal St for 10–12 min. This is NOT the A/C/E Canal station beside the hotel | $3 each</description>
+      <Placemark>
+        <name>1. 08:45 Sheraton Tribeca departure</name>
+        <description>See the itinerary for details.</description>
+        <styleUrl>#pin-hotel-1</styleUrl>
+        <Point>
+          <coordinates>-74.0042500,40.7211500,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>2. 10:00–12:30 The Metropolitan Museum of Art</name>
+        <description>Tickets to buy; budget $150 for five at adult rates.</description>
+        <styleUrl>#pin-sight-2</styleUrl>
+        <Point>
+          <coordinates>-73.9632,40.7794,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>3. 12:30 Lunch at the Met or nearby</name>
+        <description>See the itinerary for details.</description>
+        <styleUrl>#pin-food-3</styleUrl>
+        <Point>
+          <coordinates>-73.9635,40.7794,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>4. 13:30 Central Park stroll</name>
+        <description>Bethesda Terrace, the Mall and Literary Walk.</description>
+        <styleUrl>#pin-sight-4</styleUrl>
+        <Point>
+          <coordinates>-73.9708,40.7738,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>5. 14:45 Optional Central Park Zoo</name>
+        <description>Day 8 fallback if skipped on Day 5. Last entry 15:30.</description>
+        <styleUrl>#pin-sight-5</styleUrl>
+        <Point>
+          <coordinates>-73.9719,40.7679,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>6. After the stroll or zoo: cafe break</name>
+        <description>Approximate area.</description>
+        <styleUrl>#pin-food-6</styleUrl>
+        <Point>
+          <coordinates>-73.9700,40.7650,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>7. After browsing: Sheraton Tribeca</name>
+        <description>See the itinerary for details.</description>
+        <styleUrl>#pin-hotel-7</styleUrl>
+        <Point>
+          <coordinates>-74.0042500,40.7211500,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Day 8 — schematic stop order (not navigation)</name>
+        <styleUrl>#line-route</styleUrl>
+        <LineString>
+          <coordinates>-74.0042500,40.7211500,0 -73.9632,40.7794,0 -73.9635,40.7794,0 -73.9708,40.7738,0 -73.9719,40.7679,0 -73.9700,40.7650,0 -74.0042500,40.7211500,0</coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Day 9 — Guggenheim, Times Square, Theatre &amp; Mass</name>
+      <description>Sunday 3 January 2027 — stops in visiting order
+
+Transport
+09:20 | Canal St/Lafayette: uptown 6 to 86 St; walk to the Guggenheim | ~45–60 min | Use the 6 station at Lafayette Street. From 86 St, walk west to Fifth Avenue and north to East 88th Street. | $3 each
+
+12:30–13:15 | Guggenheim to Times Square by subway | Allow 45 min | Walk to 86 St/Lexington Ave. Take a downtown 4, 5 or 6 to Grand Central; transfer to the westbound 7 or Times Square Shuttle. | $3 each
+
+14:15 | Walk to New World Stages, Stage 4 | ~10–15 min | 340 West 50th Street, between Eighth and Ninth Avenues. Be there by 14:30. | Free
+
+After the show | Downtown C or E from 50 St to W 4 St; walk to St. Joseph's | ~30 min | Use the downtown entrance at Eighth Avenue. Exit W 4 St at Waverly Place/Sixth Avenue and walk north to 371 Sixth Avenue at Washington Place. Aim to arrive by 17:45. | $3 each
+
+After dinner | Walk from Greenwich Village to Sheraton Tribeca | ~20–30 min | Walk south via Sixth Avenue toward Canal Street. Subway backup: downtown A/C/E from W 4 St to Canal St. | Free</description>
+      <Placemark>
+        <name>1. 09:20 Sheraton Tribeca departure</name>
+        <description>See the itinerary for details.</description>
+        <styleUrl>#pin-hotel-1</styleUrl>
+        <Point>
+          <coordinates>-74.0042500,40.7211500,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>2. 10:30–12:30 Guggenheim Museum</name>
+        <description>1071 Fifth Avenue at East 88th Street.</description>
+        <styleUrl>#pin-sight-2</styleUrl>
+        <Point>
+          <coordinates>-73.958925,40.782993,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>3. 13:15–14:15 Times Square and quick lunch</name>
+        <description>See the itinerary for details.</description>
+        <styleUrl>#pin-sight-3</styleUrl>
+        <Point>
+          <coordinates>-73.9855,40.7580,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>4. 14:30 arrival / 15:00 The Play That Goes Wrong</name>
+        <description>New World Stages, Stage 4, 340 West 50th Street.</description>
+        <styleUrl>#pin-show-4</styleUrl>
+        <Point>
+          <coordinates>-73.98757,40.76276,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>5. 18:00 Mass at St. Joseph's</name>
+        <description>371 Sixth Avenue. Allow about 30 minutes from the theatre by subway.</description>
+        <styleUrl>#pin-mass-5</styleUrl>
+        <Point>
+          <coordinates>-74.0004,40.7322,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>6. 19:15 Dinner in Greenwich Village</name>
+        <description>Approximate area.</description>
+        <styleUrl>#pin-food-6</styleUrl>
+        <Point>
+          <coordinates>-74.0004,40.7322,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>7. After dinner: Sheraton Tribeca</name>
+        <description>See the itinerary for details.</description>
+        <styleUrl>#pin-hotel-7</styleUrl>
+        <Point>
+          <coordinates>-74.0042500,40.7211500,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Day 9 — schematic stop order (not navigation)</name>
+        <styleUrl>#line-route</styleUrl>
+        <LineString>
+          <coordinates>-74.0042500,40.7211500,0 -73.958925,40.782993,0 -73.9855,40.7580,0 -73.98757,40.76276,0 -74.0004,40.7322,0 -74.0004,40.7322,0 -74.0042500,40.7211500,0</coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Day 10–11 — 9/11 Museum, Departure &amp; Inbound Flights</name>
+      <description>Monday 4 – Tuesday 5 January 2027 — stops in visiting order
+
+Transport
+08:20 | Walk south via Church St to the 9/11 Museum | ~20–30 min | Museum entrance is at 180 Greenwich St, within the memorial plaza; allow entry/security time before the 09:00 booking. Walking is good value for five and avoids a short subway ride | Free
+
+13:45 | Walk north to Sheraton Tribeca | ~20–30 min | From World Trade Center use Church St / West Broadway toward Canal; shorter if lunch is already in Tribeca | Free
+
+15:15 | Canal/Sixth Ave: FAR ROCKAWAY-bound A to Howard Beach; AirTrain to T8 | Allow 80–100 min | Do NOT take a Lefferts Boulevard-bound A or the C. At Howard Beach leave subway, pay AirTrain separately and board toward terminals; exit Terminal 8. Target about 16:45–17:00, at least three hours before 20:05 departure; depart earlier if service is disrupted | $41.75 for all five</description>
+      <Placemark>
+        <name>1. 08:00 Sheraton Tribeca: check out / store bags</name>
+        <description>Stop 1. Planning time only; see revised PDF for details. Venue pins without a booked address are approximate. Theatre pins are provisional until a show is chosen.</description>
+        <styleUrl>#pin-hotel-1</styleUrl>
+        <Point>
+          <coordinates>-74.0042500,40.7211500,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>2. 09:00–12:00 9/11 Museum</name>
+        <description>Stop 2. Planning time only; see revised PDF for details. Venue pins without a booked address are approximate. Theatre pins are provisional until a show is chosen.</description>
+        <styleUrl>#pin-sight-2</styleUrl>
+        <Point>
+          <coordinates>-74.0134,40.7115,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>3. 12:00 9/11 Memorial</name>
+        <description>Stop 3. Planning time only; see revised PDF for details. Venue pins without a booked address are approximate. Theatre pins are provisional until a show is chosen.</description>
+        <styleUrl>#pin-sight-3</styleUrl>
+        <Point>
+          <coordinates>-74.0134,40.7115,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>4. 12:15 Oculus</name>
+        <description>Stop 4. Planning time only; see revised PDF for details. Venue pins without a booked address are approximate. Theatre pins are provisional until a show is chosen.</description>
+        <styleUrl>#pin-sight-4</styleUrl>
+        <Point>
+          <coordinates>-74.0114,40.7116,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>5. 12:45 Lunch near WTC / Tribeca (venue TBC)</name>
+        <description>Stop 5. Planning time only; see revised PDF for details. Venue pins without a booked address are approximate. Theatre pins are provisional until a show is chosen.</description>
+        <styleUrl>#pin-food-5</styleUrl>
+        <Point>
+          <coordinates>-74.006,40.7205,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>6. 14:30–15:00 Sheraton Tribeca: collect bags</name>
+        <description>Stop 6. Planning time only; see revised PDF for details. Venue pins without a booked address are approximate. Theatre pins are provisional until a show is chosen.</description>
+        <styleUrl>#pin-hotel-6</styleUrl>
+        <Point>
+          <coordinates>-74.0042500,40.7211500,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>7. Around 17:00 arrival / 20:05 flight JFK Terminal 8</name>
+        <description>Leave hotel at 15:15: Far Rockaway-bound A from Canal St to Howard Beach, then AirTrain to T8. Target 16:45–17:00 arrival. $41.75 group fare before caps; check service first.</description>
+        <styleUrl>#pin-flight-7</styleUrl>
+        <Point>
+          <coordinates>-73.7781,40.6413,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Day 10 — schematic order via Howard Beach (not track geometry)</name>
+        <styleUrl>#line-route</styleUrl>
+        <LineString>
+          <coordinates>-74.0042500,40.7211500,0 -74.0134,40.7115,0 -74.0134,40.7115,0 -74.0114,40.7116,0 -74.006,40.7205,0 -74.0042500,40.7211500,0 -74.0053,40.7209,0 -73.8303,40.6605,0 -73.7900,40.6460,0</coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Transport — stations and airport interchanges</name>
+      <description>Transfer points, not extra sightseeing stops. Use the day-folder transport notes and PDF for direction, fare and timing. Coordinates are map aids; follow station signs for the actual entrance.</description>
+      <Placemark>
+        <name>Canal St A/C/E — beside hotel</name>
+        <description>Main hotel station at Sixth Ave/West Broadway. Stairs, no street-to-platform elevator. Airport A, Midtown E, museum C.</description>
+        <styleUrl>#pin-hotel-1</styleUrl>
+        <Point>
+          <coordinates>-74.0053,40.7209,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Canal St 1 — Varick St</name>
+        <description>Separate station; downtown 1 to South Ferry for Battery Park.</description>
+        <styleUrl>#pin-hotel-1</styleUrl>
+        <Point>
+          <coordinates>-74.0069,40.7229,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Canal St 6 / N/Q/R/W — Lafayette/Broadway</name>
+        <description>Eastern complex, 10–12 min walk from hotel. 6 to Grand Central; N/R return from southeast Central Park.</description>
+        <styleUrl>#pin-hotel-1</styleUrl>
+        <Point>
+          <coordinates>-74.0015,40.7189,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Howard Beach — A / AirTrain</name>
+        <description>Recommended JFK interchange. AirTrain five-person fare $26.75 on ONE method; city subway five fares $15 on individual methods. Outbound A must say Far Rockaway.</description>
+        <styleUrl>#pin-hotel-1</styleUrl>
+        <Point>
+          <coordinates>-73.8303,40.6605,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Jamaica — AirTrain / LIRR / E</name>
+        <description>Backup via E to Canal; or faster rail section on LIRR to Penn with another subway transfer. Check live connections.</description>
+        <styleUrl>#pin-hotel-1</styleUrl>
+        <Point>
+          <coordinates>-73.8080,40.6997,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Penn Station — LIRR / A/C/E</name>
+        <description>A/C/E subway on Eighth Avenue side. Use downtown trains to Canal after LIRR.</description>
+        <styleUrl>#pin-hotel-1</styleUrl>
+        <Point>
+          <coordinates>-73.9937,40.7506,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>5 Av/53 St — E</name>
+        <description>E for Rockefeller Center / Radio City; downtown return train says World Trade Center.</description>
+        <styleUrl>#pin-hotel-1</styleUrl>
+        <Point>
+          <coordinates>-73.9752,40.7602,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Court St — R</name>
+        <description>DUMBO to Dyker Heights: Bay Ridge-bound R to 86 St.</description>
+        <styleUrl>#pin-hotel-1</styleUrl>
+        <Point>
+          <coordinates>-73.9918,40.6941,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>86 St / Fourth Ave — R</name>
+        <description>Walk 25–30 min east/north to Dyker Heights central lights.</description>
+        <styleUrl>#pin-hotel-1</styleUrl>
+        <Point>
+          <coordinates>-74.0284,40.6227,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>79 St / New Utrecht Ave — D</name>
+        <description>After lights, walk about 20–25 min; Manhattan/Bronx-bound D to W 4 St, then downtown A/C/E to Canal.</description>
+        <styleUrl>#pin-hotel-1</styleUrl>
+        <Point>
+          <coordinates>-74.00059,40.61358,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>W 4 St — A/C/E and D interchange</name>
+        <description>Free in-station change D to downtown A/C/E; also near St. Joseph church.</description>
+        <styleUrl>#pin-hotel-1</styleUrl>
+        <Point>
+          <coordinates>-74.0005,40.7323,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>81 St — C / M79-SBS</name>
+        <description>C for Natural History; eastbound M79 across park for the Met. Check active bus stop in MTA app.</description>
+        <styleUrl>#pin-hotel-1</styleUrl>
+        <Point>
+          <coordinates>-73.9720,40.7814,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>5 Av/59 St — N/R</name>
+        <description>Return from southeast Central Park: downtown N/R to Canal/Broadway, then walk west to hotel.</description>
+        <styleUrl>#pin-hotel-1</styleUrl>
+        <Point>
+          <coordinates>-73.9733,40.7648,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>86 St / Lexington Av — 4/5/6</name>
+        <description>For the Guggenheim on Day 9.</description>
+        <styleUrl>#pin-hotel-1</styleUrl>
+        <Point>
+          <coordinates>-73.9557,40.7795,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>50 St / Eighth Av — C/E</name>
+        <description>Downtown C/E to W 4 St after the Day 9 show.</description>
+        <styleUrl>#pin-hotel-1</styleUrl>
+        <Point>
+          <coordinates>-73.9859,40.7623,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

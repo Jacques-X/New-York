@@ -1,0 +1,471 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document>
+<name>New York Itinerary</name>
+<description>26 Dec 2026 - 5 Jan 2027. Numbered pins show the order stops are visited each day; the hotel is its own numbered stop every time it is visited.</description>
+<Style id="pin-flight-1"><IconStyle><color>ff9e6820</color><scale>1.15</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/1.png</href></Icon></IconStyle><LabelStyle><scale>0.9</scale></LabelStyle></Style>
+<Style id="pin-flight-6"><IconStyle><color>ff9e6820</color><scale>1.15</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/6.png</href></Icon></IconStyle><LabelStyle><scale>0.9</scale></LabelStyle></Style>
+<Style id="pin-food-3"><IconStyle><color>ff1c62b6</color><scale>1.15</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/3.png</href></Icon></IconStyle><LabelStyle><scale>0.9</scale></LabelStyle></Style>
+<Style id="pin-food-4"><IconStyle><color>ff1c62b6</color><scale>1.15</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/4.png</href></Icon></IconStyle><LabelStyle><scale>0.9</scale></LabelStyle></Style>
+<Style id="pin-food-5"><IconStyle><color>ff1c62b6</color><scale>1.15</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/5.png</href></Icon></IconStyle><LabelStyle><scale>0.9</scale></LabelStyle></Style>
+<Style id="pin-hotel-1"><IconStyle><color>ff650d0d</color><scale>1.15</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/1.png</href></Icon></IconStyle><LabelStyle><scale>0.9</scale></LabelStyle></Style>
+<Style id="pin-hotel-2"><IconStyle><color>ff650d0d</color><scale>1.15</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/2.png</href></Icon></IconStyle><LabelStyle><scale>0.9</scale></LabelStyle></Style>
+<Style id="pin-hotel-5"><IconStyle><color>ff650d0d</color><scale>1.15</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/5.png</href></Icon></IconStyle><LabelStyle><scale>0.9</scale></LabelStyle></Style>
+<Style id="pin-hotel-6"><IconStyle><color>ff650d0d</color><scale>1.15</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/6.png</href></Icon></IconStyle><LabelStyle><scale>0.9</scale></LabelStyle></Style>
+<Style id="pin-hotel-7"><IconStyle><color>ff650d0d</color><scale>1.15</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/7.png</href></Icon></IconStyle><LabelStyle><scale>0.9</scale></LabelStyle></Style>
+<Style id="pin-hotel-8"><IconStyle><color>ff650d0d</color><scale>1.15</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/8.png</href></Icon></IconStyle><LabelStyle><scale>0.9</scale></LabelStyle></Style>
+<Style id="pin-mass-2"><IconStyle><color>ff242486</color><scale>1.15</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/2.png</href></Icon></IconStyle><LabelStyle><scale>0.9</scale></LabelStyle></Style>
+<Style id="pin-show-4"><IconStyle><color>ff8a2d65</color><scale>1.15</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/4.png</href></Icon></IconStyle><LabelStyle><scale>0.9</scale></LabelStyle></Style>
+<Style id="pin-show-5"><IconStyle><color>ff8a2d65</color><scale>1.15</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/5.png</href></Icon></IconStyle><LabelStyle><scale>0.9</scale></LabelStyle></Style>
+<Style id="pin-show-6"><IconStyle><color>ff8a2d65</color><scale>1.15</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/6.png</href></Icon></IconStyle><LabelStyle><scale>0.9</scale></LabelStyle></Style>
+<Style id="pin-show-7"><IconStyle><color>ff8a2d65</color><scale>1.15</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/7.png</href></Icon></IconStyle><LabelStyle><scale>0.9</scale></LabelStyle></Style>
+<Style id="pin-sight-2"><IconStyle><color>ff865a2e</color><scale>1.15</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/2.png</href></Icon></IconStyle><LabelStyle><scale>0.9</scale></LabelStyle></Style>
+<Style id="pin-sight-3"><IconStyle><color>ff865a2e</color><scale>1.15</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/3.png</href></Icon></IconStyle><LabelStyle><scale>0.9</scale></LabelStyle></Style>
+<Style id="pin-sight-4"><IconStyle><color>ff865a2e</color><scale>1.15</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/4.png</href></Icon></IconStyle><LabelStyle><scale>0.9</scale></LabelStyle></Style>
+<Style id="pin-sight-5"><IconStyle><color>ff865a2e</color><scale>1.15</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/5.png</href></Icon></IconStyle><LabelStyle><scale>0.9</scale></LabelStyle></Style>
+<Style id="pin-sight-6"><IconStyle><color>ff865a2e</color><scale>1.15</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/6.png</href></Icon></IconStyle><LabelStyle><scale>0.9</scale></LabelStyle></Style>
+<Style id="line-route"><LineStyle><color>ff9a9488</color><width>2</width></LineStyle></Style>
+<Folder>
+<name>Day 1 — Outbound Flights &amp; Arrival</name>
+<description>Sat 26 Dec 2026 — numbered in visiting order, hotel included</description>
+<Placemark>
+<name>1. 18:45 JFK Airport</name>
+<description><![CDATA[Stop 1 · Sat 26 Dec 2026 &#183; 18:45<br/><b>Flight</b><br/>Arrive Terminal 8, clear immigration &amp; customs.]]></description>
+<styleUrl>#pin-flight-1</styleUrl>
+<Point><coordinates>-73.7781,40.6413,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>2. 20:30 Sheraton Tribeca</name>
+<description><![CDATA[Stop 2 · Sat 26 Dec 2026 &#183; 20:30<br/><b>Hotel / logistics</b><br/>Check in &amp; rest — 370 Canal St.]]></description>
+<styleUrl>#pin-hotel-2</styleUrl>
+<Point><coordinates>-74.0044,40.7233,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Day 1 — Outbound Flights &amp; Arrival route (in order)</name>
+<styleUrl>#line-route</styleUrl>
+<LineString><tessellate>1</tessellate><coordinates>-73.7781,40.6413,0 -74.0044,40.7233,0</coordinates></LineString>
+</Placemark>
+</Folder>
+<Folder>
+<name>Day 2 — Midtown Holiday Icons</name>
+<description>Sun 27 Dec 2026 — numbered in visiting order, hotel included</description>
+<Placemark>
+<name>1. 07:45 Sheraton Tribeca</name>
+<description><![CDATA[Stop 1 · Sun 27 Dec 2026 &#183; 07:45<br/><b>Hotel / logistics</b><br/>Depart for Mass.]]></description>
+<styleUrl>#pin-hotel-1</styleUrl>
+<Point><coordinates>-74.0044,40.7233,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>2. 08:00 St. Peter's Church</name>
+<description><![CDATA[Stop 2 · Sun 27 Dec 2026 &#183; 08:00<br/><b>Mass</b><br/>Sunday Mass, 22 Barclay St.]]></description>
+<styleUrl>#pin-mass-2</styleUrl>
+<Point><coordinates>-74.0099,40.7127,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>3. 09:30 Times Square</name>
+<description><![CDATA[Stop 3 · Sun 27 Dec 2026 &#183; 09:30<br/><b>Sightseeing</b><br/>Family photos in the morning light.]]></description>
+<styleUrl>#pin-sight-3</styleUrl>
+<Point><coordinates>-73.9855,40.758,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4. 12:00 Rockefeller Center / Top of the Rock</name>
+<description><![CDATA[Stop 4 · Sun 27 Dec 2026 &#183; 12:00<br/><b>Sightseeing</b>]]></description>
+<styleUrl>#pin-sight-4</styleUrl>
+<Point><coordinates>-73.9787,40.7587,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>5. 13:30 Lunch near Rockefeller Center</name>
+<description><![CDATA[Stop 5 · Sun 27 Dec 2026 &#183; 13:30<br/><b>Food</b>]]></description>
+<styleUrl>#pin-food-5</styleUrl>
+<Point><coordinates>-73.979,40.7587,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>6. 14:30 Free time — Fifth Avenue shops</name>
+<description><![CDATA[Stop 6 · Sun 27 Dec 2026 &#183; 14:30<br/><b>Sightseeing</b><br/>Saks windows, Rockefeller rink, browsing before the show.]]></description>
+<styleUrl>#pin-sight-6</styleUrl>
+<Point><coordinates>-73.98,40.759,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>7. 19:00 Radio City Music Hall</name>
+<description><![CDATA[Stop 7 · Sun 27 Dec 2026 &#183; 19:00<br/><b>Show</b><br/>Christmas Spectacular — the Rockettes.]]></description>
+<styleUrl>#pin-show-7</styleUrl>
+<Point><coordinates>-73.98,40.76,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>8. 21:40 Sheraton Tribeca</name>
+<description><![CDATA[Stop 8 · Sun 27 Dec 2026 &#183; 21:40<br/><b>Hotel / logistics</b><br/>Return after Radio City.]]></description>
+<styleUrl>#pin-hotel-8</styleUrl>
+<Point><coordinates>-74.0044,40.7233,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Day 2 — Midtown Holiday Icons route (in order)</name>
+<styleUrl>#line-route</styleUrl>
+<LineString><tessellate>1</tessellate><coordinates>-74.0044,40.7233,0 -74.0099,40.7127,0 -73.9855,40.758,0 -73.9787,40.7587,0 -73.979,40.7587,0 -73.98,40.759,0 -73.98,40.76,0 -74.0044,40.7233,0</coordinates></LineString>
+</Placemark>
+</Folder>
+<Folder>
+<name>Day 3 — Lower Manhattan &amp; Historic Landmarks</name>
+<description>Mon 28 Dec 2026 — numbered in visiting order, hotel included</description>
+<Placemark>
+<name>1. 08:45 Sheraton Tribeca</name>
+<description><![CDATA[Stop 1 · Mon 28 Dec 2026 &#183; 08:45<br/><b>Hotel / logistics</b><br/>Depart for Battery Park.]]></description>
+<styleUrl>#pin-hotel-1</styleUrl>
+<Point><coordinates>-74.0044,40.7233,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>2. 09:00 Battery Park</name>
+<description><![CDATA[Stop 2 · Mon 28 Dec 2026 &#183; 09:00<br/><b>Sightseeing</b><br/>Ferry departure for Statue of Liberty &amp; Ellis Island.]]></description>
+<styleUrl>#pin-sight-2</styleUrl>
+<Point><coordinates>-74.017,40.7033,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>3. 13:30 9/11 Memorial &amp; Museum</name>
+<description><![CDATA[Stop 3 · Mon 28 Dec 2026 &#183; 13:30<br/><b>Sightseeing</b>]]></description>
+<styleUrl>#pin-sight-3</styleUrl>
+<Point><coordinates>-74.0134,40.7115,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4. 16:30 Oculus Plaza &amp; Wall Street</name>
+<description><![CDATA[Stop 4 · Mon 28 Dec 2026 &#183; 16:30<br/><b>Sightseeing</b>]]></description>
+<styleUrl>#pin-sight-4</styleUrl>
+<Point><coordinates>-74.0099,40.7115,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>5. 18:30 Dinner in Tribeca</name>
+<description><![CDATA[Stop 5 · Mon 28 Dec 2026 &#183; 18:30<br/><b>Food</b>]]></description>
+<styleUrl>#pin-food-5</styleUrl>
+<Point><coordinates>-74.0089,40.7195,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>6. 19:30 Sheraton Tribeca</name>
+<description><![CDATA[Stop 6 · Mon 28 Dec 2026 &#183; 19:30<br/><b>Hotel / logistics</b><br/>Return after dinner, close to the hotel.]]></description>
+<styleUrl>#pin-hotel-6</styleUrl>
+<Point><coordinates>-74.0044,40.7233,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Day 3 — Lower Manhattan &amp; Historic Landmarks route (in order)</name>
+<styleUrl>#line-route</styleUrl>
+<LineString><tessellate>1</tessellate><coordinates>-74.0044,40.7233,0 -74.017,40.7033,0 -74.0134,40.7115,0 -74.0099,40.7115,0 -74.0089,40.7195,0 -74.0044,40.7233,0</coordinates></LineString>
+</Placemark>
+</Folder>
+<Folder>
+<name>Day 4 — Brooklyn Bridge, DUMBO &amp; Dyker Heights</name>
+<description>Tue 29 Dec 2026 — numbered in visiting order, hotel included</description>
+<Placemark>
+<name>1. 09:00 Sheraton Tribeca</name>
+<description><![CDATA[Stop 1 · Tue 29 Dec 2026 &#183; 09:00<br/><b>Hotel / logistics</b><br/>Depart for Brooklyn Bridge.]]></description>
+<styleUrl>#pin-hotel-1</styleUrl>
+<Point><coordinates>-74.0044,40.7233,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>2. 09:15 Brooklyn Bridge</name>
+<description><![CDATA[Stop 2 · Tue 29 Dec 2026 &#183; 09:15<br/><b>Sightseeing</b><br/>Cross on foot into DUMBO.]]></description>
+<styleUrl>#pin-sight-2</styleUrl>
+<Point><coordinates>-73.9969,40.7061,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>3. 11:30 Juliana's Pizza</name>
+<description><![CDATA[Stop 3 · Tue 29 Dec 2026 &#183; 11:30<br/><b>Food</b><br/>DUMBO — opens 11:30, no reservations.]]></description>
+<styleUrl>#pin-food-3</styleUrl>
+<Point><coordinates>-73.9935,40.7028,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4. 13:00 Brooklyn Bridge Park</name>
+<description><![CDATA[Stop 4 · Tue 29 Dec 2026 &#183; 13:00<br/><b>Sightseeing</b><br/>DUMBO waterfront &amp; streets.]]></description>
+<styleUrl>#pin-sight-4</styleUrl>
+<Point><coordinates>-73.9967,40.7024,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>5. 14:30 Free time — DUMBO waterfront</name>
+<description><![CDATA[Stop 5 · Tue 29 Dec 2026 &#183; 14:30<br/><b>Sightseeing</b><br/>Jane's Carousel &amp; photo spots.]]></description>
+<styleUrl>#pin-sight-5</styleUrl>
+<Point><coordinates>-73.9925,40.7033,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>6. 18:00 Dyker Heights</name>
+<description><![CDATA[Stop 6 · Tue 29 Dec 2026 &#183; 18:00<br/><b>Sightseeing</b><br/>Christmas lights display.]]></description>
+<styleUrl>#pin-sight-6</styleUrl>
+<Point><coordinates>-74.009,40.618,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>7. 20:45 Sheraton Tribeca</name>
+<description><![CDATA[Stop 7 · Tue 29 Dec 2026 &#183; 20:45<br/><b>Hotel / logistics</b><br/>Return from Dyker Heights.]]></description>
+<styleUrl>#pin-hotel-7</styleUrl>
+<Point><coordinates>-74.0044,40.7233,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Day 4 — Brooklyn Bridge, DUMBO &amp; Dyker Heights route (in order)</name>
+<styleUrl>#line-route</styleUrl>
+<LineString><tessellate>1</tessellate><coordinates>-74.0044,40.7233,0 -73.9969,40.7061,0 -73.9935,40.7028,0 -73.9967,40.7024,0 -73.9925,40.7033,0 -74.009,40.618,0 -74.0044,40.7233,0</coordinates></LineString>
+</Placemark>
+</Folder>
+<Folder>
+<name>Day 5 — Upper West Side &amp; Central Park</name>
+<description>Wed 30 Dec 2026 — numbered in visiting order, hotel included</description>
+<Placemark>
+<name>1. 09:30 Sheraton Tribeca</name>
+<description><![CDATA[Stop 1 · Wed 30 Dec 2026 &#183; 09:30<br/><b>Hotel / logistics</b><br/>Depart for the Upper West Side.]]></description>
+<styleUrl>#pin-hotel-1</styleUrl>
+<Point><coordinates>-74.0044,40.7233,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>2. 10:00 American Museum of Natural History</name>
+<description><![CDATA[Stop 2 · Wed 30 Dec 2026 &#183; 10:00<br/><b>Sightseeing</b>]]></description>
+<styleUrl>#pin-sight-2</styleUrl>
+<Point><coordinates>-73.974,40.7813,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>3. 13:30 Central Park Zoo</name>
+<description><![CDATA[Stop 3 · Wed 30 Dec 2026 &#183; 13:30<br/><b>Sightseeing</b>]]></description>
+<styleUrl>#pin-sight-3</styleUrl>
+<Point><coordinates>-73.9719,40.7679,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4. 15:30 Wollman Rink</name>
+<description><![CDATA[Stop 4 · Wed 30 Dec 2026 &#183; 15:30<br/><b>Sightseeing</b><br/>Ice skating.]]></description>
+<styleUrl>#pin-sight-4</styleUrl>
+<Point><coordinates>-73.9744,40.7662,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>5. 18:05 Sheraton Tribeca</name>
+<description><![CDATA[Stop 5 · Wed 30 Dec 2026 &#183; 18:05<br/><b>Hotel / logistics</b><br/>Return from Central Park.]]></description>
+<styleUrl>#pin-hotel-5</styleUrl>
+<Point><coordinates>-74.0044,40.7233,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Day 5 — Upper West Side &amp; Central Park route (in order)</name>
+<styleUrl>#line-route</styleUrl>
+<LineString><tessellate>1</tessellate><coordinates>-74.0044,40.7233,0 -73.974,40.7813,0 -73.9719,40.7679,0 -73.9744,40.7662,0 -74.0044,40.7233,0</coordinates></LineString>
+</Placemark>
+</Folder>
+<Folder>
+<name>Day 6 — Grand Central, Empire State &amp; NYE Cruise</name>
+<description>Thu 31 Dec 2026 — numbered in visiting order, hotel included</description>
+<Placemark>
+<name>1. 09:00 Sheraton Tribeca</name>
+<description><![CDATA[Stop 1 · Thu 31 Dec 2026 &#183; 09:00<br/><b>Hotel / logistics</b><br/>Depart for Grand Central.]]></description>
+<styleUrl>#pin-hotel-1</styleUrl>
+<Point><coordinates>-74.0044,40.7233,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>2. 09:30 Grand Central Terminal</name>
+<description><![CDATA[Stop 2 · Thu 31 Dec 2026 &#183; 09:30<br/><b>Sightseeing</b><br/>Main concourse &amp; Whispering Gallery.]]></description>
+<styleUrl>#pin-sight-2</styleUrl>
+<Point><coordinates>-73.9772,40.7527,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>3. 11:30 Empire State Building</name>
+<description><![CDATA[Stop 3 · Thu 31 Dec 2026 &#183; 11:30<br/><b>Sightseeing</b><br/>86th floor.]]></description>
+<styleUrl>#pin-sight-3</styleUrl>
+<Point><coordinates>-73.9857,40.7484,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4. 13:30 Fifth Avenue</name>
+<description><![CDATA[Stop 4 · Thu 31 Dec 2026 &#183; 13:30<br/><b>Sightseeing</b><br/>St. Patrick's Cathedral, Saks windows, Bryant Park Winter Village.]]></description>
+<styleUrl>#pin-sight-4</styleUrl>
+<Point><coordinates>-73.9759,40.7585,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>5. 16:00 Sheraton Tribeca</name>
+<description><![CDATA[Stop 5 · Thu 31 Dec 2026 &#183; 16:00<br/><b>Hotel / logistics</b><br/>Return to hotel, dress warmly.]]></description>
+<styleUrl>#pin-hotel-5</styleUrl>
+<Point><coordinates>-74.0044,40.7233,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>6. 19:00 NYE Harbor Fireworks Cruise</name>
+<description><![CDATA[Stop 6 · Thu 31 Dec 2026 &#183; 19:00<br/><b>Show</b><br/>Departs from Lower Manhattan piers.]]></description>
+<styleUrl>#pin-show-6</styleUrl>
+<Point><coordinates>-74.0165,40.7115,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>7. 00:15+1 Sheraton Tribeca</name>
+<description><![CDATA[Stop 7 · Thu 31 Dec 2026 &#183; 00:15+1<br/><b>Hotel / logistics</b><br/>Late return after the fireworks cruise.]]></description>
+<styleUrl>#pin-hotel-7</styleUrl>
+<Point><coordinates>-74.0044,40.7233,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Day 6 — Grand Central, Empire State &amp; NYE Cruise route (in order)</name>
+<styleUrl>#line-route</styleUrl>
+<LineString><tessellate>1</tessellate><coordinates>-74.0044,40.7233,0 -73.9772,40.7527,0 -73.9857,40.7484,0 -73.9759,40.7585,0 -74.0044,40.7233,0 -74.0165,40.7115,0 -74.0044,40.7233,0</coordinates></LineString>
+</Placemark>
+</Folder>
+<Folder>
+<name>Day 7 — New Year's Day &amp; First Broadway Show</name>
+<description>Fri 1 Jan 2027 — numbered in visiting order, hotel included</description>
+<Placemark>
+<name>1. 08:03 Sheraton Tribeca</name>
+<description><![CDATA[Stop 1 · Fri 1 Jan 2027 &#183; 08:03<br/><b>Hotel / logistics</b><br/>Depart for Mass.]]></description>
+<styleUrl>#pin-hotel-1</styleUrl>
+<Point><coordinates>-74.0044,40.7233,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>2. 08:15 St. Peter's Church</name>
+<description><![CDATA[Stop 2 · Fri 1 Jan 2027 &#183; 08:15<br/><b>Mass</b><br/>Solemnity of Mary — Holy Day of Obligation (time is a placeholder).]]></description>
+<styleUrl>#pin-mass-2</styleUrl>
+<Point><coordinates>-74.0099,40.7127,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>3. 10:30 Late Family Brunch</name>
+<description><![CDATA[Stop 3 · Fri 1 Jan 2027 &#183; 10:30<br/><b>Food</b><br/>Tribeca or Soho.]]></description>
+<styleUrl>#pin-food-3</styleUrl>
+<Point><coordinates>-74.003,40.7223,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4. 14:00 Broadway Matinee</name>
+<description><![CDATA[Stop 4 · Fri 1 Jan 2027 &#183; 14:00<br/><b>Show</b><br/>Show TBD — Theater District.]]></description>
+<styleUrl>#pin-show-4</styleUrl>
+<Point><coordinates>-73.986,40.759,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>5. 18:30 Dinner in Hell's Kitchen</name>
+<description><![CDATA[Stop 5 · Fri 1 Jan 2027 &#183; 18:30<br/><b>Food</b>]]></description>
+<styleUrl>#pin-food-5</styleUrl>
+<Point><coordinates>-73.9918,40.7638,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>6. 20:30 Sheraton Tribeca</name>
+<description><![CDATA[Stop 6 · Fri 1 Jan 2027 &#183; 20:30<br/><b>Hotel / logistics</b><br/>Return after dinner.]]></description>
+<styleUrl>#pin-hotel-6</styleUrl>
+<Point><coordinates>-74.0044,40.7233,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Day 7 — New Year's Day &amp; First Broadway Show route (in order)</name>
+<styleUrl>#line-route</styleUrl>
+<LineString><tessellate>1</tessellate><coordinates>-74.0044,40.7233,0 -74.0099,40.7127,0 -74.003,40.7223,0 -73.986,40.759,0 -73.9918,40.7638,0 -74.0044,40.7233,0</coordinates></LineString>
+</Placemark>
+</Folder>
+<Folder>
+<name>Day 8 — Art &amp; Upper East Side</name>
+<description>Sat 2 Jan 2027 — numbered in visiting order, hotel included</description>
+<Placemark>
+<name>1. 09:30 Sheraton Tribeca</name>
+<description><![CDATA[Stop 1 · Sat 2 Jan 2027 &#183; 09:30<br/><b>Hotel / logistics</b><br/>Depart for the Met.]]></description>
+<styleUrl>#pin-hotel-1</styleUrl>
+<Point><coordinates>-74.0044,40.7233,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>2. 10:00 The Metropolitan Museum of Art</name>
+<description><![CDATA[Stop 2 · Sat 2 Jan 2027 &#183; 10:00<br/><b>Sightseeing</b>]]></description>
+<styleUrl>#pin-sight-2</styleUrl>
+<Point><coordinates>-73.9632,40.7794,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>3. 13:00 Lunch at the Met</name>
+<description><![CDATA[Stop 3 · Sat 2 Jan 2027 &#183; 13:00<br/><b>Food</b>]]></description>
+<styleUrl>#pin-food-3</styleUrl>
+<Point><coordinates>-73.9635,40.7794,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4. 14:00 Free time — Central Park</name>
+<description><![CDATA[Stop 4 · Sat 2 Jan 2027 &#183; 14:00<br/><b>Sightseeing</b><br/>Relax by the Met steps or stroll the park.]]></description>
+<styleUrl>#pin-sight-4</styleUrl>
+<Point><coordinates>-73.966,40.78,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>5. 17:00 Upper East Side Shops</name>
+<description><![CDATA[Stop 5 · Sat 2 Jan 2027 &#183; 17:00<br/><b>Sightseeing</b><br/>Madison / Fifth Ave.]]></description>
+<styleUrl>#pin-sight-5</styleUrl>
+<Point><coordinates>-73.9566,40.7736,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>6. 19:00 Sheraton Tribeca</name>
+<description><![CDATA[Stop 6 · Sat 2 Jan 2027 &#183; 19:00<br/><b>Hotel / logistics</b><br/>Return from the Upper East Side.]]></description>
+<styleUrl>#pin-hotel-6</styleUrl>
+<Point><coordinates>-74.0044,40.7233,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Day 8 — Art &amp; Upper East Side route (in order)</name>
+<styleUrl>#line-route</styleUrl>
+<LineString><tessellate>1</tessellate><coordinates>-74.0044,40.7233,0 -73.9632,40.7794,0 -73.9635,40.7794,0 -73.966,40.78,0 -73.9566,40.7736,0 -74.0044,40.7233,0</coordinates></LineString>
+</Placemark>
+</Folder>
+<Folder>
+<name>Day 9 — High Line, Chelsea &amp; Second Broadway Show</name>
+<description>Sun 3 Jan 2027 — numbered in visiting order, hotel included</description>
+<Placemark>
+<name>1. 07:48 Sheraton Tribeca</name>
+<description><![CDATA[Stop 1 · Sun 3 Jan 2027 &#183; 07:48<br/><b>Hotel / logistics</b><br/>Depart for Mass.]]></description>
+<styleUrl>#pin-hotel-1</styleUrl>
+<Point><coordinates>-74.0044,40.7233,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>2. 08:00 St. Peter's Church</name>
+<description><![CDATA[Stop 2 · Sun 3 Jan 2027 &#183; 08:00<br/><b>Mass</b><br/>Sunday Mass.]]></description>
+<styleUrl>#pin-mass-2</styleUrl>
+<Point><coordinates>-74.0099,40.7127,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>3. 09:45 The High Line</name>
+<description><![CDATA[Stop 3 · Sun 3 Jan 2027 &#183; 09:45<br/><b>Sightseeing</b><br/>Meatpacking / Chelsea entrance.]]></description>
+<styleUrl>#pin-sight-3</styleUrl>
+<Point><coordinates>-74.0087,40.7398,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4. 10:30 Chelsea Market</name>
+<description><![CDATA[Stop 4 · Sun 3 Jan 2027 &#183; 10:30<br/><b>Food</b><br/>Coffee, food hall, boutiques.]]></description>
+<styleUrl>#pin-food-4</styleUrl>
+<Point><coordinates>-74.006,40.7424,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>5. 14:00 Second Broadway Show</name>
+<description><![CDATA[Stop 5 · Sun 3 Jan 2027 &#183; 14:00<br/><b>Show</b><br/>Show TBD — Theater District.]]></description>
+<styleUrl>#pin-show-5</styleUrl>
+<Point><coordinates>-73.986,40.759,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>6. 18:20 Sheraton Tribeca</name>
+<description><![CDATA[Stop 6 · Sun 3 Jan 2027 &#183; 18:20<br/><b>Hotel / logistics</b><br/>Return after the second show.]]></description>
+<styleUrl>#pin-hotel-6</styleUrl>
+<Point><coordinates>-74.0044,40.7233,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Day 9 — High Line, Chelsea &amp; Second Broadway Show route (in order)</name>
+<styleUrl>#line-route</styleUrl>
+<LineString><tessellate>1</tessellate><coordinates>-74.0044,40.7233,0 -74.0099,40.7127,0 -74.0087,40.7398,0 -74.006,40.7424,0 -73.986,40.759,0 -74.0044,40.7233,0</coordinates></LineString>
+</Placemark>
+</Folder>
+<Folder>
+<name>Day 10–11 — Soho, Departure &amp; Inbound Flights</name>
+<description>Mon 4 – Tue 5 Jan 2027 — numbered in visiting order, hotel included</description>
+<Placemark>
+<name>1. 09:00 Sheraton Tribeca</name>
+<description><![CDATA[Stop 1 · Mon 4 – Tue 5 Jan 2027 &#183; 09:00<br/><b>Hotel / logistics</b><br/>Check out, leave luggage with reception.]]></description>
+<styleUrl>#pin-hotel-1</styleUrl>
+<Point><coordinates>-74.0044,40.7233,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>2. 09:30 Soho</name>
+<description><![CDATA[Stop 2 · Mon 4 – Tue 5 Jan 2027 &#183; 09:30<br/><b>Sightseeing</b><br/>Spring St / Prince St shopping.]]></description>
+<styleUrl>#pin-sight-2</styleUrl>
+<Point><coordinates>-73.9982,40.7233,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>3. 13:00 Final Relaxed Lunch</name>
+<description><![CDATA[Stop 3 · Mon 4 – Tue 5 Jan 2027 &#183; 13:00<br/><b>Food</b><br/>Near the hotel.]]></description>
+<styleUrl>#pin-food-3</styleUrl>
+<Point><coordinates>-74.006,40.7205,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4. 14:00 Free time — last stroll around Tribeca/Soho</name>
+<description><![CDATA[Stop 4 · Mon 4 – Tue 5 Jan 2027 &#183; 14:00<br/><b>Sightseeing</b>]]></description>
+<styleUrl>#pin-sight-4</styleUrl>
+<Point><coordinates>-74.002,40.722,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>5. 16:30 Sheraton Tribeca</name>
+<description><![CDATA[Stop 5 · Mon 4 – Tue 5 Jan 2027 &#183; 16:30<br/><b>Hotel / logistics</b><br/>Collect bags before heading to JFK (moved earlier for a safer airport buffer).]]></description>
+<styleUrl>#pin-hotel-5</styleUrl>
+<Point><coordinates>-74.0044,40.7233,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>6. 20:05 JFK Airport</name>
+<description><![CDATA[Stop 6 · Mon 4 – Tue 5 Jan 2027 &#183; 20:05<br/><b>Flight</b><br/>Depart for London Heathrow, then home to Malta.]]></description>
+<styleUrl>#pin-flight-6</styleUrl>
+<Point><coordinates>-73.7781,40.6413,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Day 10–11 — Soho, Departure &amp; Inbound Flights route (in order)</name>
+<styleUrl>#line-route</styleUrl>
+<LineString><tessellate>1</tessellate><coordinates>-74.0044,40.7233,0 -73.9982,40.7233,0 -74.006,40.7205,0 -74.002,40.722,0 -74.0044,40.7233,0 -73.7781,40.6413,0</coordinates></LineString>
+</Placemark>
+</Folder>
+</Document></kml>

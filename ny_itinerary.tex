@@ -1,0 +1,476 @@
+\documentclass[11pt]{article}
+
+\usepackage[margin=1.8cm,top=2.1cm,bottom=2.2cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+
+\usepackage{tikz}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{parskip}
+\usepackage{etoolbox}
+\usepackage{fancyhdr}
+\usepackage{tabularx}
+\usepackage{colortbl}
+\usepackage{textcomp}
+
+
+% ---- palette (a small coordinated "travel poster" set) ----
+\definecolor{navy}{RGB}{21,45,79}
+\definecolor{massred}{RGB}{134,32,36}
+\definecolor{flightblue}{RGB}{32,104,158}
+\definecolor{foodorange}{RGB}{182,98,28}
+\definecolor{showpurple}{RGB}{101,45,138}
+\definecolor{transitgray}{RGB}{108,108,108}
+\definecolor{tealc}{RGB}{13,112,101}
+\definecolor{paper}{RGB}{253,252,250}
+\definecolor{hairline}{RGB}{210,206,198}
+
+\pagecolor{paper}
+
+\newcommand{\sfb}{\sffamily\bfseries}
+
+\titleformat{\section}{\Large\sfb\color{navy}}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\large\sfb\color{navy}}{\thesubsection}{0.6em}{}
+\titlespacing*{\section}{0pt}{1.6em}{0.7em}
+\titlespacing*{\subsection}{0pt}{1.2em}{0.5em}
+
+\hypersetup{colorlinks=true, linkcolor=navy, urlcolor=navy}
+
+% ---- running header/footer ----
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.5pt}
+\renewcommand{\footrulewidth}{0.4pt}
+\fancyheadoffset{0pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{hairline}\leaders\hrule height\headrulewidth\hfill}}
+\renewcommand{\footrule}{\hbox to\headwidth{\color{hairline}\leaders\hrule height\footrulewidth\hfill}}
+\fancyhead[L]{\footnotesize\sffamily\color{navy!75} New York Itinerary}
+\fancyhead[R]{\footnotesize\sffamily\color{navy!75} 26 Dec 2026 \textendash\ 5 Jan 2027}
+\fancyfoot[C]{\footnotesize\sffamily\color{navy!60} \thepage}
+\fancypagestyle{plain}{\pagestyle{fancy}}
+
+% ---- day heading: \dayheading{badge text}{date}{theme} ----
+\newcommand{\dayheading}[3]{%
+\newpage%
+\medskip
+\noindent
+\begin{tikzpicture}[baseline=(a.base)]
+\node[fill=navy, rounded corners=9pt, inner xsep=8pt, inner ysep=4pt,
+      text=paper, font=\sffamily\bfseries\small] (a) {DAY #1};
+\end{tikzpicture}%
+\hspace{8pt}{\large\sfb\color{navy} #3}\\[3pt]
+\hspace{1pt}{\footnotesize\sffamily\color{navy!55} #2}\\[3pt]
+{\color{hairline}\rule{\linewidth}{0.6pt}}
+\par\vspace{6pt}
+}
+
+% ---- event card: \evcard[color]{time}{activity}{notes}{tag} ----
+% For destination/event cards, tag = cost. For travel cards, tag = duration.
+\newcommand{\evcard}[5][navy]{%
+\begin{tcolorbox}[
+  colback=#1!4!paper, colframe=#1!55!black,
+  colbacktitle=#1!58!black, coltitle=paper,
+  fonttitle=\sffamily\bfseries\small,
+  boxrule=0.4pt, arc=2.2mm,
+  left=8pt, right=8pt, top=4pt, bottom=6pt, boxsep=1pt,
+  before skip=4pt, after skip=4pt,
+  title={\textsf{#2}\hfill{\footnotesize\normalfont\textsf{#5}}}
+]
+\textbf{#3}\\[2pt]{\footnotesize #4}
+\end{tcolorbox}%
+}
+
+% ---- travel connector: \travel[cost]{time}{mode/route}{duration}{detail} ----
+% A slim, unboxed divider between destination cards -- deliberately NOT a card.
+\newcommand{\travel}[5][]{%
+\par\vspace{3pt}\noindent
+\begin{minipage}{\linewidth}
+\centering\footnotesize\sffamily\color{transitgray!30!black}
+\textbf{#2}\ \textperiodcentered\ \textit{#3}\ \textperiodcentered\ \textbf{#4}%
+\ifblank{#1}{}{\ \textperiodcentered\ #1}%
+\ifblank{#5}{}{\\[1pt]{\scriptsize #5}}\par
+\end{minipage}\par\vspace{3pt}
+}
+
+% ---- reference card (non time-based) ----
+\newtcolorbox{refcard}[2][navy]{
+  colback=#1!4!paper, colframe=#1!55!black,
+  colbacktitle=#1!58!black, coltitle=paper, fonttitle=\sffamily\bfseries\small,
+  boxrule=0.4pt, arc=2.2mm, left=9pt, right=9pt, top=6pt, bottom=7pt,
+  before skip=4pt, after skip=4pt,
+  title={\textsf{#2}}
+}
+
+% ---- legend swatch ----
+\newcommand{\swatch}[2]{\tikz[baseline=-0.15em]{\fill[#1] (0,0) rectangle (0.9em,0.9em);}~\textsf{#2}}
+
+\title{\sffamily\bfseries\color{navy}\Huge New York Itinerary}
+\author{\sffamily\color{navy!70} 26 December 2026 \textendash\ 5 January 2027}
+\date{}
+
+\begin{document}
+
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture,overlay]
+\begin{scope}[shift={(current page.south west)},x=\paperwidth,y=\paperheight]
+\fill[paper] (0,0) rectangle (1,1);
+\fill[navy] (0,0.425) rectangle (1,1);
+\fill[foodorange!65!paper] (0.085,0.918) rectangle (0.145,0.922);
+\node[anchor=west,text=paper!75!navy,font=\sffamily\fontsize{10}{12}\selectfont] at (0.17,0.92) {A FAMILY WINTER JOURNEY};
+\node[anchor=north west,inner sep=0,text=paper,font=\sffamily\bfseries\fontsize{78}{80}\selectfont] at (0.08,0.88) {NEW};
+\node[anchor=north west,inner sep=0,text=paper,font=\sffamily\bfseries\fontsize{78}{80}\selectfont] at (0.08,0.777) {YORK};
+\node[anchor=west,text=paper!80!navy,font=\sffamily\fontsize{15}{18}\selectfont] at (0.085,0.655) {Christmas lights. City nights. A new year.};
+\node[anchor=west,text=paper,font=\sffamily\fontsize{11}{14}\selectfont] at (0.085,0.614) {26 DECEMBER 2026 --- 5 JANUARY 2027};
+% A geometric skyline, drawn as vector artwork for crisp printing.
+\fill[paper!10!navy] (0,0.425) -- (0,0.49) -- (0.07,0.49) -- (0.07,0.53) -- (0.12,0.53) -- (0.12,0.50) -- (0.18,0.50) -- (0.18,0.55) -- (0.23,0.55) -- (0.23,0.51) -- (0.31,0.51) -- (0.31,0.535) -- (0.38,0.535) -- (0.38,0.49) -- (0.44,0.49) -- (0.44,0.53) -- (0.51,0.53) -- (0.51,0.50) -- (0.61,0.50) -- (0.61,0.56) -- (0.67,0.56) -- (0.67,0.515) -- (0.74,0.515) -- (0.74,0.54) -- (0.81,0.54) -- (0.81,0.485) -- (0.88,0.485) -- (0.88,0.525) -- (0.94,0.525) -- (0.94,0.49) -- (1,0.49) -- (1,0.425) -- cycle;
+\fill[paper!23!navy] (0.03,0.425) rectangle (0.10,0.475);
+\fill[paper!23!navy] (0.12,0.425) rectangle (0.18,0.495);
+% Empire State-inspired stepped tower.
+\fill[paper!35!navy] (0.205,0.425) -- (0.205,0.50) -- (0.218,0.50) -- (0.218,0.534) -- (0.231,0.534) -- (0.231,0.552) -- (0.241,0.552) -- (0.241,0.573) -- (0.25,0.573) -- (0.25,0.552) -- (0.26,0.552) -- (0.26,0.534) -- (0.273,0.534) -- (0.273,0.50) -- (0.286,0.50) -- (0.286,0.425) -- cycle;
+\draw[paper!65!navy,line width=0.8pt] (0.245,0.57) -- (0.245,0.593);
+\fill[paper!23!navy] (0.31,0.425) rectangle (0.365,0.48);
+\fill[paper!23!navy] (0.39,0.425) rectangle (0.45,0.505);
+\fill[paper!23!navy] (0.475,0.425) rectangle (0.53,0.468);
+% One World Trade Center-inspired tapered tower.
+\fill[paper!35!navy] (0.57,0.425) -- (0.59,0.565) -- (0.625,0.565) -- (0.645,0.425) -- cycle;
+\draw[paper!65!navy,line width=0.8pt] (0.6075,0.565) -- (0.6075,0.602);
+\fill[paper!23!navy] (0.67,0.425) rectangle (0.72,0.49);
+\fill[paper!23!navy] (0.75,0.425) rectangle (0.815,0.51);
+\fill[paper!23!navy] (0.84,0.425) rectangle (0.895,0.475);
+\fill[paper!23!navy] (0.92,0.425) rectangle (0.98,0.50);
+\foreach \xx in {0.135,0.158,0.405,0.429,0.768,0.794,0.936,0.959}{
+ \foreach \yy in {0.445,0.462}{\fill[foodorange!55!paper] (\xx,\yy) rectangle +(0.006,0.004);}}
+\draw[foodorange!65!paper,line width=1.1pt] (0,0.425) -- (1,0.425);
+% Trip facts.
+\node[anchor=north west,inner sep=0,text=navy,font=\sffamily\bfseries\fontsize{26}{28}\selectfont] at (0.085,0.393) {09};
+\node[anchor=north west,inner sep=0,text=navy,font=\sffamily\bfseries\fontsize{26}{28}\selectfont] at (0.38,0.393) {02};
+\node[anchor=north west,inner sep=0,text=navy,font=\sffamily\bfseries\fontsize{26}{28}\selectfont] at (0.675,0.393) {03};
+\node[anchor=west,inner sep=0,text=navy!70,font=\sffamily\fontsize{9}{11}\selectfont] at (0.085,0.342) {NIGHTS IN NEW YORK};
+\node[anchor=west,inner sep=0,text=navy!70,font=\sffamily\fontsize{9}{11}\selectfont] at (0.38,0.342) {BOROUGHS TO EXPLORE};
+\node[anchor=west,inner sep=0,text=navy!70,font=\sffamily\fontsize{9}{11}\selectfont] at (0.675,0.342) {CHURCHES FOR MASS};
+\draw[hairline] (0.085,0.315) -- (0.915,0.315);
+\node[anchor=north west,inner sep=0,text=navy,font=\sffamily\bfseries\fontsize{10}{12}\selectfont] at (0.085,0.291) {YOUR BASE};
+\node[anchor=north west,inner sep=0,text=navy,font=\fontsize{16}{19}\selectfont] at (0.085,0.266) {Sheraton Tribeca};
+\node[anchor=north west,inner sep=0,text=navy!65,font=\sffamily\fontsize{9}{12}\selectfont] at (0.085,0.237) {370 Canal Street, Manhattan};
+\node[anchor=north west,inner sep=0,text=navy,font=\sffamily\bfseries\fontsize{10}{12}\selectfont] at (0.51,0.291) {THE HIGHLIGHTS};
+\node[anchor=north west,inner sep=0,text=navy!80,text width=0.405\paperwidth,font=\fontsize{11}{16}\selectfont] at (0.51,0.266) {Skyline views \& harbour crossings\\Broadway, Rockettes \& festive lights\\Museums, neighbourhoods \& quiet moments};
+\draw[hairline] (0.085,0.18) -- (0.915,0.18);
+\node[anchor=north west,inner sep=0,text=navy,font=\sffamily\bfseries\fontsize{9}{11}\selectfont] at (0.085,0.158) {INSIDE YOUR ITINERARY};
+\node[anchor=north west,inner sep=0,text=navy!70,text width=0.83\paperwidth,font=\sffamily\fontsize{9}{13}\selectfont] at (0.085,0.133) {Day-by-day plans, travel allowances, meal breaks and booking notes.\\Flight details, Broadway choices and parish schedules are included.};
+\node[anchor=west,inner sep=0,font=\sffamily\fontsize{8}{10}\selectfont,text=navy!80] at (0.085,0.075) {\swatch{flightblue}{Flight}\quad\swatch{massred}{Mass}\quad\swatch{navy}{Sights}\quad\swatch{foodorange}{Food}\quad\swatch{showpurple}{Show}\quad\swatch{tealc}{Hotel}};
+\node[anchor=west,inner sep=0,text=navy!50,font=\sffamily\fontsize{8}{10}\selectfont] at (0.085,0.035) {MALTA \ \textperiodcentered\ LONDON \ \textperiodcentered\ NEW YORK};
+\node[anchor=east,inner sep=0,text=navy!50,font=\sffamily\fontsize{8}{10}\selectfont] at (0.915,0.035) {WINTER 2026 / 27};
+\end{scope}
+\end{tikzpicture}
+\null
+
+\dayheading{1}{Saturday 26 December 2026}{Outbound Flights \& Arrival}
+\evcard[flightblue]{07:45}{Depart Malta --- KM100, KM Malta Airlines}{PNR SDNEPB \textperiodcentered\ Duration 3h40m}{}
+\evcard[flightblue]{10:25}{Arrive London Heathrow (Terminal 4)}{}{}
+\travel[Free transfer]{Connection}{Heathrow T4 to T3}{5h10m layover}{Through-connection: purple Flight Connections signs and free airside bus to T3, then security. Self-connection: reclaim bags if required; free inter-terminal rail to Terminals 2/3 and walk to T3. December 26 rail service may be limited: check holiday notices and use the signed alternative. Confirm ticket/baggage arrangements first}
+\evcard[flightblue]{15:35}{Depart London Heathrow (Terminal 3) --- BA1510, op.\ by American Airlines}{PNR YIXEO7 \textperiodcentered\ Duration 8h10m}{}
+\evcard[flightblue]{18:45}{Arrive JFK (Terminal 8)}{Clear immigration/customs}{}
+\travel[\$41.75 for all five]{After immigration \& bags}{AirTrain to Howard Beach; Manhattan-bound A to Canal St}{Allow 75--100 min}{At T8 follow AirTrain signs; board HOWARD BEACH, not Jamaica. At Howard Beach pay AirTrain, then enter subway separately; take the A toward Manhattan/Inwood--207 St. Exit Canal St at Sixth Ave/West Broadway; walk 2--4 min to 370 Canal St. Canal St has stairs; full fare/payment guide at the back}
+\evcard[tealc]{Around 21:00--22:30}{Check in \& rest --- Sheraton Tribeca}{Flexible estimate after 18:45 landing; immigration, baggage and train waits may push arrival later}{}
+
+\dayheading{2}{Sunday 27 December 2026}{Rockefeller Center, Cathedral Mass \& Rockettes}
+\evcard[foodorange]{08:00--08:40}{Breakfast near the hotel}{Leave by 08:40 for the 09:30 arrival target.}{}
+\travel[\$3 each]{08:40}{Canal St A/C/E: uptown E to 5 Av/53 St; walk to Top of the Rock}{$\sim$35--45 min}{Take a Queens/Jamaica Center-bound E from Canal at Sixth Avenue. Exit at Fifth Avenue, walk south to West 50th Street, turn right and continue toward Sixth Avenue.}
+\evcard[navy]{09:30 arrival; 10:00 entry}{Top of the Rock}{Use the red-carpet entrance at \href{https://www.rockefellercenter.com/tickets/top-of-the-rock-observation-deck/}{50 West 50th Street}, between Fifth and Sixth Avenues. Have the 10:00 ticket ready.}{CityPASS}
+\evcard[navy]{11:00--12:00}{Rockefeller Center plaza \& shops}{Christmas tree, plaza and rink views after the observation deck.}{Free}
+\evcard[foodorange]{12:00--12:35}{Quick lunch near Rockefeller Center}{\href{https://www.rockefellercenter.com/dine/ace-s-pizza/}{Ace's Pizza} for slices or subs (opens 11:00), or \href{https://www.rockefellercenter.com/dine/alidoro-nyc/}{Alidoro} for Italian sandwiches (opens noon on Sundays). Both are on the Rink Level. Choose the shorter queue or order ahead.}{}
+\travel{12:35}{Walk to St. Patrick's Cathedral}{$\sim$5--10 min}{Fifth Avenue between 50th and 51st Streets. Aim to be seated by 12:45.}
+\evcard[massred]{13:00--14:00}{Mass --- St. Patrick's Cathedral}{English Mass with music. Published regular Sunday start is 13:00. Reconfirm Christmas-week schedule.}{}
+\evcard[navy]{14:00--15:15}{Fifth Avenue \& holiday windows}{Keep it relaxed. A short Bryant Park stop is optional.}{Free / shopping}
+\evcard[foodorange]{16:55--17:40}{Early dinner near Radio City}{A few minutes' walk from Rockefeller Center.}{}
+\travel{17:40}{Walk to Radio City Music Hall}{$\sim$5--10 min}{1260 Sixth Avenue. Aim to arrive by 18:00 for security and seating.}
+\evcard[showpurple]{19:00--20:30}{Rockettes Christmas Spectacular --- Radio City}{90 minutes with no intermission. \href{https://www.ticketmaster.com/christmas-spectacular-starring-the-radio-city-rockettes-new-york-12-27-2026/event/3C006457D1DD20F7}{Tickets still to buy for the 19:00 show}.}{Tickets to buy}
+\travel[\$3 each]{After show}{Walk to 5 Av/53 St; downtown E to Canal St; hotel}{$\sim$35--45 min}{Walk about 8--12 min to the station and take a World Trade Center-bound E. Exit Canal at Sixth Avenue/West Broadway.}
+
+\dayheading{3}{Monday 28 December 2026}{Statue of Liberty, Ellis Island \& Wall Street}
+\travel[\$3 each / walk free]{09:25}{Canal St on Varick St: downtown 1 to South Ferry; walk to screening}{$\sim$25--35 min}{Use the separate 1 station at Canal/Varick. From South Ferry, walk to Castle Clinton in Battery Park. Walking all the way takes about 35--45 min and also works with a 09:25 departure.}
+\evcard[navy]{10:15 arrival; 11:15 entry}{Statue City Cruises --- Battery Park security}{Be ready to queue by 10:15 at Castle Clinton. The 11:15 ticket is for security entry. The ferry leaves after screening. Crown and pedestal access are separate.}{CityPASS}
+\evcard[navy]{Late morning--afternoon}{Statue of Liberty \& Ellis Island}{Allow roughly 4--5 hours including screening, both islands and the return ferry. Keep the Financial District stops flexible if the ferry runs late.}{}
+\evcard[foodorange]{During island visit}{Lunch / warm indoor break}{Eat on the islands; do not wait until the afternoon return}{}
+\travel[Included in ferry ticket]{15:00--15:30 target}{Join the Ellis Island ferry queue for Battery Park}{Allow 30--60 min incl. wait}{Follow New York / Battery Park signs. Aim to be back around 16:00--16:30, depending on the queue.}
+\evcard[navy]{After docking}{The Battery, Bowling Green \& Charging Bull}{Walk past the SeaGlass Carousel to Bowling Green, the U.S. Custom House and the bull. Shorten this stop if the ferry runs late.}{Free}
+\evcard[navy]{16:40}{Historic Stone Street}{Walk down Beaver or Whitehall Street into the Stone Street alley to see the historic pubs}{Free}
+\evcard[navy]{17:05--17:40}{NYSE, Federal Hall \& Trinity Church}{Up Broad Street to Wall and Nassau (Federal Hall\textquotesingle s museum closes at 17:00, so expect the exterior and Washington statue), then finish at Trinity\textquotesingle s churchyard as the skyscraper tops catch the last light}{Free}
+\evcard[foodorange]{17:50}{Early dinner on Stone Street}{About a 10-minute walk back from Trinity; the street is lively by early evening. Fallback: dinner in Tribeca on the way home}{}
+\travel[Free]{After dinner}{Walk from Stone Street to Sheraton Tribeca}{$\sim$25--35 min}{Head north toward Church St/West Broadway and Canal St. If cold or tired: walk to Rector St 1, take uptown 1 to Canal/Varick, then walk to hotel (\$3 each; roughly 20--30 min total)}
+
+\dayheading{4}{Tuesday 29 December 2026}{Brooklyn Bridge, DUMBO \& Dyker Heights Lights}
+\travel[Free]{09:00}{Walk to Brooklyn Bridge pedestrian entrance at City Hall}{$\sim$20--25 min}{Walk south/east via Church St and Chambers St to Centre St/Park Row. Follow pedestrian-ramp signs; do not enter vehicle approaches}
+\evcard[navy]{09:25--10:10}{Cross Brooklyn Bridge on foot}{Allow 40--45 minutes including photo stops; follow the pedestrian path}{Free}
+\travel[Free]{Around 10:10}{Brooklyn Bridge pedestrian exit to DUMBO}{$\sim$10--15 min}{Use the Washington St/Prospect St pedestrian stairs toward DUMBO; allow more time if continuing to the ramp exit}
+\evcard[navy]{10:30--12:15}{DUMBO \& Brooklyn Bridge Park}{Skyline views along the park paths, and the famous Washington Street photo of the Manhattan Bridge framing the Empire State Building}{Free}
+\evcard[navy]{12:15--14:30}{Time Out Market walk-through \& DUMBO}{Browse the indoor market for a warm break, then explore nearby if the weather is good. Keep the 14:30 queue for Juliana's.}{Free to browse}
+\evcard[foodorange]{15:00}{Early dinner --- Juliana's pizza}{Opens 11:30 and takes no reservations: join the queue around 14:30. Dinner is early on purpose so you reach Dyker Heights while the lights are on}{\$25--\$35 per pizza}
+\travel[\$3 each total]{15:45}{Walk to Court St R; Bay Ridge-bound R to 86 St}{$\sim$55--65 min}{Walk 15--20 min toward Court/Montague St, then allow waiting plus about 35--40 min on R. From eastern DUMBO, Jay St--MetroTech R is an alternative; use the nearer entrance on the day}
+\travel[Free]{After subway}{Walk from 86 St / Fourth Ave to Dyker Heights lights}{$\sim$25--30 min}{Walk east along 86th St toward 11th--13th Avenues, then north toward 83rd--84th Streets; budget 80--95 min from DUMBO in total. No subway stop is in the centre of the lights}
+\evcard[navy]{17:15--19:15}{Dyker Heights Christmas Lights}{Main area: 83rd--86th Streets between 11th and 13th Avenues; homeowners invest thousands in professionally designed displays. Most are switched off around 21:00--22:00; Monday--Thursday is calmer than the weekend.\\[3pt]\textbf{Lucy Spata\textquotesingle s House (84th Street):} Lucy is widely credited with starting the entire neighbourhood tradition back in the 1980s to honour her late mother. Her house is the epitome of ``Christmas meets Las Vegas'': packed wall-to-wall with thousands of lights, tiers of moving animatronics, and a massive collection of life-sized dolls and toy soldiers.\\[3pt]\textbf{The Polizzotto House (84th Street):} Right across the street from Lucy\textquotesingle s house, famous for its towering 29-foot-tall animated wooden Toy Soldiers guarding the front lawn, alongside a giant, motorised Santa Claus}{Free}
+\travel[\$3 each total]{Around 19:15}{Walk to 79 St D; Manhattan-bound D to W 4 St, then downtown A/C/E to Canal St}{$\sim$75--95 min}{From the central displays, walk about 20--25 min east toward 79 St/New Utrecht Ave. Take BRONX/NORWOOD-bound D (express sections avoid much of the long all-local R ride). At W 4 St follow signs to any downtown A/C/E, all of which serve Canal St. Simpler backup: 86 St R direct to Canal/Broadway, then 10--12 min walk west}
+
+\dayheading{5}{Wednesday 30 December 2026}{Natural History, Optional Zoo \& Century 21}
+\travel[\$3 each]{08:40}{Canal St A/C/E: uptown C to 81 St; walk to the museum}{$\sim$35--45 min}{Take a 168 St-bound C. Allow time to walk from the station to the entrance and arrive by 09:30.}
+\evcard[navy]{09:30 arrival; 10:00 entry}{American Museum of Natural History}{Have the 10:00 timed ticket ready. Visit until about 13:15 and pick two or three priority halls. See the highlights reference.}{CityPASS}
+\evcard[foodorange]{13:15--14:00}{Lunch near the museum}{Take a break before the afternoon.}{}
+\travel[Free]{14:00 if visiting the zoo}{Walk through Central Park to the zoo}{$\sim$35--45 min}{Head to Fifth Avenue at East 64th Street. Cold-weather alternative: eastbound M79, then walk south.}
+\evcard[navy]{14:45--16:00}{Optional Central Park Zoo}{Go today or on Day 8. Buy a date-specific ticket if you go. Winter last entry is 15:30. The \href{https://centralparkzoo.com/shop/ticket-options}{zoo lists \$22.95 for ages 13+}; budget about \$25 each.}{Tickets to buy if going}
+\travel[\$3 each]{16:00 from zoo / earlier if skipped}{Subway to Century 21 near the World Trade Center}{$\sim$35--50 min}{From the zoo, walk to 5 Av/59 St and take a downtown R to Cortlandt St. If skipping the zoo, take a downtown C from 81 St to Chambers St and walk.}
+\evcard[navy]{Around 16:50}{Century 21 shopping}{\href{https://c21stores.com/}{22 Cortlandt Street}. Go earlier if skipping the zoo. Check holiday hours.}{}
+\travel[Free]{After shopping}{Walk to Sheraton Tribeca}{$\sim$15--20 min}{Head north via Church Street and west along Canal Street.}
+\evcard[foodorange]{Evening}{Dinner in Tribeca}{Keep it simple after a long museum day.}{}
+
+\dayheading{6}{Thursday 31 December 2026}{Grand Central, Empire State \& NYE Cruise}
+\travel[\$3 each]{08:45}{Walk to Canal/Lafayette; uptown 6 to Grand Central--42 St}{$\sim$35--45 min}{The 6 is in the eastern Canal St complex, about 10--12 min from hotel. Take a BRONX/PELHAM BAY PARK-bound 6. This longer walk buys a direct ride and avoids a Midtown transfer}
+\evcard[navy]{09:30--10:30}{Grand Central main concourse \& Whispering Gallery}{Look up at the celestial ceiling; find the Whispering Gallery outside the Oyster Bar on the lower dining concourse. Highlights and nearby restaurants on the reference page}{Free}
+\travel[Free]{10:30}{Walk from Grand Central to Empire State visitor entrance}{$\sim$20--25 min}{Walk south toward 34th St, then west toward Fifth Ave; visitor entrance is at 20 W 34th St. Walking is simpler than another subway ride}
+\evcard[navy]{11:00--12:30}{Empire State Building, 86th floor}{Proposed entry window; reserve the slot in the My CityPASS app}{CityPASS}
+\evcard[foodorange]{12:30--13:30}{Lunch near Empire State Building}{Prefer to eat near Grand Central instead? See the restaurant list on the reference page}{}
+\travel[\$3 each]{13:30}{Walk to Penn Station / Eighth Ave; downtown A/C/E to Canal St}{$\sim$30--40 min}{Walk west along 34th St to Eighth Ave (about 10--15 min). Enter the A/C/E subway, not the LIRR platforms; any downtown A/C/E stops at Canal beside the hotel}
+\evcard[tealc]{14:30--19:00}{Hotel rest \& change for the cruise}{Allow time for an early meal before leaving for the pier.}{}
+\travel[Free]{19:00}{Leave hotel for Pier 36}{$\sim$35--45 min on foot}{Head east along Canal Street, then toward Montgomery and South Streets. Pier 36 is at 299 South Street. Allow extra time for New Year's Eve crowds.}
+\evcard[showpurple]{20:30--00:30 next day}{Liberty Belle Yacht --- New Year's Eve cruise}{\href{https://www.newyears.com/e/liberty-belle-nyc-yacht-cruise}{Pier 36, 299 South Street}. Boards at 20:30, departs at 21:30 sharp and returns at 00:30 on January 1.}{All ages}
+\travel[Free]{After docking}{Walk from Pier 36 back to Sheraton Tribeca}{$\sim$35--45 min on foot}{Allow extra time to disembark. A rideshare with room for all five is a backup.}
+
+\dayheading{7}{Friday 1 January 2027}{Soho, St. Francis Mass \& Broadway}
+\evcard[foodorange]{09:45--10:30}{First brunch of the new year --- Soho}{A later start after the NYE cruise. Reserve in advance: Balthazar (Spring St) is the classic; Citizen of SoHo (Lafayette St) is the casual option}{}
+\evcard[navy]{10:30--11:00}{Soho cast-iron streets \& shops}{Soho is open on January 1 and the morning is quiet: stroll Greene, Mercer and Broome Streets, with Prince and Spring for boutiques. More on the reference page}{Free / shopping}
+\travel[\$3 each]{11:00}{Canal St A/C/E: uptown A/C/E to 34 St--Penn; St. Francis}{$\sim$25--40 min}{Allow for walking from your Soho stop. Exit toward 33rd St/Eighth Ave; walk to 135 W 31st St (about 8--12 min). Any uptown A/C/E works; aim to arrive by 11:45}
+\evcard[massred]{12:00 --- PROVISIONAL}{Mass --- St. Francis of Assisi}{New Year's Day 2027 schedule not yet verified. Noon is supported by its regular weekday schedule and January 1, 2026 Mass-intention listing, not a confirmed 2027 service. Reserve until about 13:00; reconfirm with parish before fixing the day}{}
+\travel{Around 13:00}{Walk to Broadway Theatre at 1681 Broadway (West 53rd Street)}{$\sim$25--30 min}{Walk north from St. Francis to Broadway and West 53rd Street. Be at the theatre by 13:30. If Mass runs late, take the uptown 1 from 34 St--Penn Station to 50 St.}
+\evcard[showpurple]{14:00--16:30}{The Great Gatsby --- Broadway Theatre}{Arrive by 13:30 at 1681 Broadway. Running time is about 2 hours 30 minutes including intermission. \href{https://broadwaydirect.com/show/the-great-gatsby/}{Show and venue details}.}{}
+\evcard[tealc]{16:30 onward}{Coffee / flexible indoor break}{Take a break near the theatre before dinner.}{}
+\travel{Before dinner}{Walk to Hell's Kitchen}{$\sim$10--20 min}{Restaurant to be chosen}
+\evcard[foodorange]{18:30}{Dinner in Hell's Kitchen}{}{}
+\travel[\$3 each]{After dinner}{Walk to 42 St--Port Authority; downtown A/C/E to Canal St}{$\sim$30--45 min}{Choose the nearest entrance on Eighth Ave around 40th--44th St. Any downtown A/C/E works. From northern Hell\textquotesingle s Kitchen, 50 St C/E may save walking}
+
+\dayheading{8}{Saturday 2 January 2027}{Met Highlights \& Central Park}
+\travel[\$3 each incl. bus transfer]{08:45}{Uptown C to 81 St; eastbound M79-SBS; walk to the Met}{$\sim$45--65 min}{Start at Canal/Sixth Ave. At 81 St find the current eastbound M79 stop in the MTA app; ride across the park to Fifth Ave/E 79 St, then walk north 5--8 min to the Met. Tap the SAME personal card/device on the bus within two hours for the free transfer}
+\evcard[navy]{10:00--12:30}{The Metropolitan Museum of Art}{The Met opens at 10:00. \href{https://www.metmuseum.org/plan-your-visit}{Tickets still to buy}. Budget \$150 for five at the \$30 adult rate. Check eligibility for the \$17 student rate. Priorities: Arms and Armor, Temple of Dendur, European paintings and Astor Court.}{Tickets to buy}
+\evcard[foodorange]{12:30--13:15}{Lunch at the Met or nearby}{}{}
+\travel[Free]{13:15}{Walk from the Met south through Central Park}{$\sim$10--15 min}{Follow park paths south toward the Mall and Bethesda Terrace. Cold-weather option: downtown M1/M2/M3/M4 on Fifth Ave to the southern end of the park (\$3 each)}
+\evcard[navy]{13:30--14:45}{Central Park stroll}{Bethesda Terrace, the Mall and Literary Walk. Finish near Fifth Avenue and East 64th Street for the optional zoo.}{Free}
+\evcard[navy]{14:45--16:00}{Optional Central Park Zoo}{Use today if you skipped the zoo on Day 5. Buy a date-specific ticket if going. Last entry is 15:30.}{Budget \$25 each}
+\evcard[foodorange]{After the stroll or zoo}{Warm cafe break}{Choose somewhere near the southeast corner of the park.}{}
+\evcard[navy]{Late afternoon, if time}{Optional Fifth Avenue browsing}{Stay near the south end of the park for the subway home.}{Free / shopping}
+\travel[\$3 each]{After browsing}{5 Av/59 St: downtown N or R to Canal/Broadway; hotel}{$\sim$35--50 min}{Use whichever downtown N/R arrives first; both normally stop at Canal. Exit Broadway and walk west along Canal St for 10--12 min. This is NOT the A/C/E Canal station beside the hotel}
+
+\dayheading{9}{Sunday 3 January 2027}{Guggenheim, Times Square, Theatre \& Mass}
+\evcard[foodorange]{08:45--09:15}{Breakfast near the hotel}{Mass is in the evening today.}{}
+\travel[\$3 each]{09:20}{Canal St/Lafayette: uptown 6 to 86 St; walk to the Guggenheim}{$\sim$45--60 min}{Use the 6 station at Lafayette Street. From 86 St, walk west to Fifth Avenue and north to East 88th Street.}
+\evcard[navy]{10:30--12:30}{Solomon R. Guggenheim Museum}{\href{https://www.guggenheim.org/plan-your-visit}{1071 Fifth Avenue at East 88th Street}. Allow two hours for the rotunda and exhibitions.}{}
+\travel[\$3 each]{12:30--13:15}{Guggenheim to Times Square by subway}{Allow 45 min}{Walk to 86 St/Lexington Ave. Take a downtown 4, 5 or 6 to Grand Central; transfer to the westbound 7 or Times Square Shuttle.}
+\evcard[navy]{13:15--14:15}{Times Square \& quick lunch}{See the lights and grab a quick bite before heading to the theatre.}{Free / food extra}
+\travel[Free]{14:15}{Walk to New World Stages, Stage 4}{$\sim$10--15 min}{340 West 50th Street, between Eighth and Ninth Avenues. Be there by 14:30.}
+\evcard[showpurple]{15:00--17:00}{The Play That Goes Wrong --- New World Stages}{Stage 4. Arrive by 14:30. Allow about two hours including intermission. \href{https://broadwaygoeswrong.com/tickets.php}{Official show details}.}{}
+\travel[\$3 each]{After the show}{Downtown C or E from 50 St to W 4 St; walk to St. Joseph's}{$\sim$30 min}{Use the downtown entrance at Eighth Avenue. Exit W 4 St at Waverly Place/Sixth Avenue and walk north to 371 Sixth Avenue at Washington Place. Aim to arrive by 17:45.}
+\evcard[massred]{18:00--19:00}{Mass --- St. Joseph's, Greenwich Village}{Published regular Sunday start is 18:00, with contemporary music. Reconfirm holiday-week schedule.}{}
+\evcard[foodorange]{Around 19:15}{Dinner in Greenwich Village}{Choose somewhere near the church. Mamoun's Falafel on MacDougal Street is a casual option. Walk past Washington Square Park on the way home.}{}
+\travel[Free]{After dinner}{Walk from Greenwich Village to Sheraton Tribeca}{$\sim$20--30 min}{Walk south via Sixth Avenue toward Canal Street. Subway backup: downtown A/C/E from W 4 St to Canal St.}
+
+\dayheading{10\textendash 11}{Monday 4 -- Tuesday 5 January 2027}{9/11 Museum, Departure \& Inbound Flights}
+\evcard[tealc]{08:00}{Check out of Sheraton Tribeca}{Leave luggage with reception; keep essentials with you}{}
+\travel[Free]{08:20}{Walk south via Church St to the 9/11 Museum}{$\sim$20--30 min}{Museum entrance is at 180 Greenwich St, within the memorial plaza; allow entry/security time before the 09:00 booking. Walking is good value for five and avoids a short subway ride}
+\evcard[navy]{09:00--12:00}{9/11 Museum}{Moved from December 28. Reserve the 09:00 entry in the My CityPASS app; confirm January 4 hours}{CityPASS}
+\evcard[navy]{12:00--12:45}{9/11 Memorial \& Oculus}{Short outdoor memorial visit and nearby Oculus; leave time for reflection}{Free}
+\evcard[foodorange]{12:45--13:45}{Final relaxed lunch near World Trade Center / Tribeca}{}{}
+\travel[Free]{13:45}{Walk north to Sheraton Tribeca}{$\sim$20--30 min}{From World Trade Center use Church St / West Broadway toward Canal; shorter if lunch is already in Tribeca}
+\evcard[tealc]{14:30--15:00}{Collect bags \& check train service}{Check A train and AirTrain status; choose the Jamaica alternative if the Howard Beach route is disrupted. Be ready to leave at 15:15}{}
+\travel[\$41.75 for all five]{15:15}{Canal/Sixth Ave: FAR ROCKAWAY-bound A to Howard Beach; AirTrain to T8}{Allow 80--100 min}{Do NOT take a Lefferts Boulevard-bound A or the C. At Howard Beach leave subway, pay AirTrain separately and board toward terminals; exit Terminal 8. Target about 16:45--17:00, at least three hours before 20:05 departure; depart earlier if service is disrupted}
+\newpage
+\section*{Return Flights --- 4--5 January}
+\evcard[flightblue]{20:05}{Depart JFK (Terminal 8) --- BA0116, British Airways}{PNR YJ2XBP \textperiodcentered\ Duration 7h05m}{}
+\evcard[flightblue]{08:10\textsuperscript{+1}}{Arrive London Heathrow (Terminal 5)}{}{}
+\travel[Free transfer]{Connection}{Heathrow T5 to T4}{3h15m layover}{Through-connection: purple Flight Connections signs, free airside bus to T4 and security. If self-connecting, follow arrival/reclaim procedures, then free H30 bus from T5 to T4 (normally every 20 min), re-check and clear security. Confirm stops and baggage arrangements before travel; do not confuse layover with transfer time}
+\evcard[flightblue]{11:25}{Depart London Heathrow (Terminal 4) --- KM101, KM Malta Airlines}{PNR IZIASL \textperiodcentered\ Duration 3h20m}{}
+\evcard[flightblue]{15:45}{Arrive home in Malta}{}{}
+
+
+\newpage
+\section*{Planning: CityPASS \& Practical Notes}
+\begin{refcard}[navy]{CityPASS --- five attractions by day}
+Use the timed tickets below. Check any remaining reservations in the My CityPASS app. Quoted price: \texttt{\texteuro}132 per adult and \texttt{\texteuro}114 for Christophe, \texttt{\texteuro}653.28 in total, against roughly \texttt{\texteuro}700 more if bought separately. (Check at checkout: four adults at \texttt{\texteuro}132 plus \texttt{\texteuro}114 comes to \texttt{\texteuro}642.00, so the \texttt{\texteuro}11.28 difference is probably fees or exchange rate.)
+\medskip
+
+{\footnotesize\sffamily
+\begin{tabular}{@{}p{2.1cm}p{7.2cm}p{5.8cm}@{}}
+\textbf{Day} & \textbf{Attraction} & \textbf{Slot to reserve}\\[2pt]
+Day 2 \textperiodcentered\ 27 Dec & Top of the Rock & 09:30 arrival; 10:00 ticket\\
+Day 3 \textperiodcentered\ 28 Dec & Statue of Liberty \& Ellis Island & 10:15 queue; 11:15 security entry\\
+Day 5 \textperiodcentered\ 30 Dec & American Museum of Natural History & 09:30 arrival; 10:00 ticket\\
+Day 6 \textperiodcentered\ 31 Dec & Empire State Building observation deck & 11:00\\
+Day 10 \textperiodcentered\ 4 Jan & 9/11 Memorial \& Museum & 09:00\\
+\end{tabular}}
+\end{refcard}
+\begin{refcard}[tealc]{Still to settle}
+\begin{itemize}[leftmargin=*,nosep,itemsep=2pt]
+\item\footnotesize \textbf{Tickets still to buy:} Rockettes (Day 2), the Met (Day 8), and Central Park Zoo only if visiting on Day 5 or Day 8.
+\item\footnotesize \textbf{US power adapters:} Malta/UK plugs are Type G and many chargers are Type C; US sockets are Type A. Pack a G-to-A or C-to-A adapter, and check that chargers are dual-voltage (100--240\,V).
+\end{itemize}
+\end{refcard}
+
+\newpage
+\section*{Reference: Day Highlights}
+\begin{refcard}[navy]{Day 4 --- DUMBO \& the Brooklyn Bridge}
+\begin{itemize}[leftmargin=*,nosep,itemsep=1pt]
+\item\footnotesize DUMBO (Down Under the Manhattan Bridge Overpass) is a beautifully restored industrial waterfront district, a short subway or ferry hop from Manhattan. You walk there across the bridge instead.
+\item\footnotesize \textbf{Teens and young adults:} the waterfront parks offer the famous view of the Manhattan Bridge framing the Empire State Building. Time Out Market is a warm indoor stop for browsing.
+\item\footnotesize \textbf{Parents:} sweeping, unobstructed skyline views, manicured paths along Brooklyn Bridge Park, and a relaxed, breezy pace away from Manhattan traffic.
+\item\footnotesize \textbf{Why it works:} crossing the Brooklyn Bridge on foot is a shared family experience, completely free, that thrills every age group.
+\end{itemize}
+\end{refcard}
+\begin{refcard}[navy]{Day 4 --- Dyker Heights Christmas Lights}
+\footnotesize One of New York's most famous, over-the-top holiday traditions: each year this residential Brooklyn neighbourhood becomes a winter wonderland, with homeowners investing thousands of dollars in massive, professionally designed displays. Main viewing area: 83rd--86th Streets, 11th--13th Avenues.
+\begin{itemize}[leftmargin=*,nosep,itemsep=1pt]
+\item\footnotesize \textbf{Lucy Spata's House (84th Street):} Lucy is widely credited with starting the neighbourhood tradition in the 1980s to honour her late mother. The house is ``Christmas meets Las Vegas'': packed wall-to-wall with thousands of lights, tiers of moving animatronics, and a massive collection of life-sized dolls and toy soldiers.
+\item\footnotesize \textbf{The Polizzotto House (84th Street):} right across the street; towering 29-foot-tall animated wooden Toy Soldiers guard the front lawn, alongside a giant, motorised Santa Claus.
+\item\footnotesize \textbf{Inflatables and nutcrackers:} several properties are overtaken by giant lawn inflatables, some as large as the houses, with wooden nutcrackers lining the driveways.
+\item\footnotesize \textbf{Music-synced shows:} a few homeowners sync tens of thousands of LED lights to holiday soundtracks played from outdoor speakers.
+\item\footnotesize \textbf{Nativity scenes:} elegant life-sized displays sit among the flashy pop-culture decorations.
+\item\footnotesize \textbf{When:} lights typically start the weekend after Thanksgiving; mid-December through Christmas is the peak. Go 17:00--21:00, as most homeowners switch off manually around 21:00--22:00.
+\item\footnotesize \textbf{Avoid weekends:} Friday to Sunday is congested with pedestrians and tour buses; Monday--Thursday evening is calmer, and Tuesday 29 December fits.
+\item\footnotesize \textbf{Getting there:} no subway stop in the centre of the lights. Take the D to 79 St or the R to 86 St, then walk uphill. The tips estimate about 15 minutes; the itinerary allows 25--30 to be safe.
+\end{itemize}
+\end{refcard}
+\newpage
+\begin{refcard}[navy]{Day 5 --- American Museum of Natural History}
+\footnotesize One of the largest natural history museums in the world, spanning four city blocks across Central Park West and 79th Street. Arrive by 09:30 for the 10:00 timed entry. With more than 40 halls, choose two or three priorities.
+\begin{itemize}[leftmargin=*,nosep,itemsep=1pt]
+\item\footnotesize \textbf{Famous fossils:} the museum's crown jewel: a towering T.\ rex with real fossil teeth, a Triceratops and a Stegosaurus. A 122-foot Titanosaur cast welcomes you to the fossil floor, its neck and head peeking out of the gallery doors into the hallway.
+\item\footnotesize \textbf{The Great Blue Whale:} a 94-foot fibreglass model hangs from the ceiling. Sit on the carpet on the lower level, directly under its belly, for one of the most peaceful views in the city.
+\item\footnotesize \textbf{Gilder Center (opened 2023):} a winding, canyon-like concrete building with the Davis Family Butterfly Vivarium (a year-round greenhouse of free-flying tropical butterflies) and a multi-story Insectarium with a giant leafcutter ant colony.
+\item\footnotesize \textbf{Hayden Planetarium:} a floating sphere inside a seven-story glass cube, plus the Cosmic Pathway, a spiral timeline that scales 13 billion years of the universe into steps and shows how brief human history is.
+\item\footnotesize \textbf{Dioramas and Dum Dum:} hyper-realistic hand-painted wildlife dioramas (the African elephants in Akeley Hall, the Pacific Northwest Coast halls) and the Easter Island Moai from the Hall of Pacific Peoples, the one that asks for ``gum gum'' in the films.
+\end{itemize}
+\end{refcard}
+\begin{refcard}[navy]{Day 6 --- Grand Central Terminal}
+\footnotesize A masterpiece of Beaux-Arts architecture completed in 1913 by Reed \& Stem and Warren \& Wetmore. The Main Concourse is 375 feet long, 120 feet wide and 125 feet high, laid out like a grand public square.
+\begin{itemize}[leftmargin=*,nosep,itemsep=1pt]
+\item\footnotesize \textbf{Celestial ceiling:} conceived by Paul C\'esar Helleu and Whitney Warren: a Mediterranean night sky with the 12 zodiac constellations and 2,500 gold-leaf stars (59 lit with LEDs). The zodiac is painted backward; the Vanderbilts, who financed the terminal, said it shows God's-eye view.
+\item\footnotesize \textbf{Information booth clock:} four faces of brass and opal glass, set to the U.S. Naval Observatory atomic clock to within one second.
+\item\footnotesize \textbf{Vanderbilt motifs:} oak leaves and acorns carved in marble, stone and brass, from the family motto ``Great oaks from little acorns grow''.
+\item\footnotesize \textbf{Bare-bulb chandeliers:} unshaded incandescent bulbs were a deliberate show of modern wealth, as one of the first fully electric terminals.
+\item\footnotesize \textbf{Smokers' Patch:} a 9-by-18-inch dark square near the Michael Jordan Steakhouse corner, left uncleaned in the 1990s restoration. Tests showed it is tar and nicotine from decades of smoke, not coal grime.
+\item\footnotesize \textbf{Whispering Gallery:} a 50-foot square rotunda on the lower Dining Concourse outside the Oyster Bar. Whisper into one corner and be heard in the diagonally opposite one. Guastavino and his son used thin glazed terracotta tiles in a herringbone pattern (Catalan vaulting); the dense, smooth-mortared tiles absorb almost no sound, so it travels along the parabolic curves of two tunnels meeting at right angles. The effect was a happy accident of a fireproof, space-efficient design.
+\end{itemize}
+\medskip
+{\footnotesize\sffamily
+\begin{tabular}{@{}p{3.6cm}p{2.6cm}p{5.0cm}p{1.6cm}p{2.6cm}@{}}
+\textbf{Restaurant} & \textbf{From GCT} & \textbf{Vibe} & \textbf{Price} & \textbf{Best for}\\[2pt]
+La Pecora Bianca & 10 min walk & Bright, chic, energetic Italian & \$\$\$ & Lunch, dinner\\
+The Elgin & 12 min walk & Trendy upscale gastropub & n/a & Dinner\\
+Parker \& Quinn & 4 min walk & Vintage factory, cosy, moody & \$\$\$ & Dinner\\
+The Comfort Diner & 7 min walk & 1950s retro, casual & \$\$ & Breakfast, lunch\\
+\end{tabular}}
+\end{refcard}
+\newpage
+\begin{refcard}[foodorange]{Day 7 --- New Year's Day in Soho}
+\begin{itemize}[leftmargin=*,nosep,itemsep=1pt]
+\item\footnotesize On New Year's Day Soho sheds the high-intensity madness of Times Square and Midtown for a relaxed, stylish, walkable vibe. Unlike many cities, retail and dining stay fully open, and locals use the holiday for casual dining, open-air photography and early winter shopping while the rest of the city sleeps off New Year's Eve.
+\item\footnotesize \textbf{Architecture without the crowds:} the morning is the best time for photographers. Stroll the Soho Cast Iron Historic District (Greene, Mercer and Broome Streets): ornate 19th-century facades and Belgian-block cobblestones, quiet before the afternoon rush.
+\item\footnotesize \textbf{Shopping and sales:} nearly all flagships on Broadway and the designer boutiques on Prince and Spring Streets are open, and many brands start aggressive post-holiday clearance sales on January 1.
+\item\footnotesize \textbf{Contemporary art:} independent galleries and pop-ups stay open (the big institutions like MoMA may be packed). The immersive Banksy Museum New York on Canal Street, on the Soho border, is open on New Year's Day.
+\item\footnotesize \textbf{First brunch of the year} is a massive New York tradition, so reserve ahead. \textbf{Balthazar} on Spring St: a sprawling, high-energy French brasserie with red leather banquettes, seafood towers and a bakery window. \textbf{La Pecora Bianca} on Prince St: bright and bustling, house-made pasta and signature spritzes, a good place to decompress after walking. \textbf{Citizen of SoHo} on Lafayette St: casual Australian-style all-day brekkie, smashed avocado toast and top espresso.
+\end{itemize}
+\end{refcard}
+\begin{refcard}[navy]{Day 8 --- The Met, mapped to your family}
+\footnotesize With five of you, from a 13-year-old to young adults (19 and 21) and parents (49 and 50), the Met is huge and fatigue sets in fast. The strategy is to focus on high-impact, visually dramatic galleries: deep history for the parents, striking aesthetics for the younger three.
+\begin{itemize}[leftmargin=*,nosep,itemsep=1pt]
+\item\footnotesize \textbf{Arms and Armor Court (first floor):} a cinematic parade of life-sized armoured knights on horseback, with samurai swords, historical firearms and royal battle gear that feels like an epic video game. Hooks the 13- and 19-year-olds; gives the parents a deep dive into European, Japanese and Islamic court life and warfare.
+\item\footnotesize \textbf{Temple of Dendur and the Egyptian wing:} the most famous room in the museum, in a soaring glass atrium over Central Park. For the 19- and 21-year-olds the scale, reflecting pool and glass walls feel modern and cool; for the parents and the 13-year-old it is a real Egyptian temple from 15 BC that you can walk through, with mummies, sarcophagi and the colossal Sphinx of Hatshepsut nearby.
+\item\footnotesize \textbf{European paintings, skylight galleries (second floor):} newly renovated, naturally lit galleries with van Gogh's \textit{Self-Portrait with a Straw Hat}, Monet's \textit{Water Lilies} and Degas's ballerinas, which the older two will recognise instantly; a peaceful stroll through Impressionism, the Renaissance and the Dutch Golden Age for the parents.
+\item\footnotesize \textbf{Astor Court (second floor, near Asian Art):} a hidden oasis: a full-scale Ming Dynasty scholar's courtyard built with 17th-century techniques and no nails or screws, with granite paths and koi-pond elements. A shared quiet break for all five.
+\item\footnotesize \textbf{Cantor Roof Garden:} seasonal, mid-April to October, so not open on your visit.
+\end{itemize}
+\end{refcard}
+\begin{refcard}[massred]{Day 9 --- Greenwich Village \& Washington Square Park}
+\begin{itemize}[leftmargin=*,nosep,itemsep=1pt]
+\item\footnotesize A completely different feel from Midtown: brownstones and leafy streets instead of skyscrapers, with a vibrant artistic energy fuelled by NYU.
+\item\footnotesize \textbf{For teens and young adults:} Washington Square Park is great for people-watching, street performers and college buzz. Nearby MacDougal Street has trendy record stores, thrift shops and late-night bites like Mamoun's Falafel.
+\item\footnotesize \textbf{For the parents:} excellent historic architecture, legendary jazz clubs such as the Blue Note, and a world-class food scene.
+\end{itemize}
+\end{refcard}
+\begin{refcard}[tealc]{Ideas if time frees up (not scheduled)}
+\begin{itemize}[leftmargin=*,nosep,itemsep=1pt]
+\item\footnotesize The soaring heights of \textbf{The Edge} at Hudson Yards or \textbf{SUMMIT One Vanderbilt}: highly interactive, thrilling and photo-centric, with strong appeal for the 13-to-21 crowd.
+\item\footnotesize \textbf{For the parents:} the classic beauty of \textbf{Bryant Park} for a more relaxed, historic pace.
+\end{itemize}
+\end{refcard}
+
+\newpage
+\section*{Reference: Theatre Performances}
+\begin{refcard}[showpurple]{Day 7 --- The Great Gatsby}
+Friday 1 January, 14:00--16:30. Arrive by 13:30 at Broadway Theatre, 1681 Broadway at West 53rd Street. \href{https://broadwaydirect.com/show/the-great-gatsby/}{Venue and running time}.
+\end{refcard}
+\begin{refcard}[showpurple]{Day 9 --- The Play That Goes Wrong}
+Sunday 3 January, 15:00--17:00. Arrive by 14:30 at New World Stages, Stage 4, 340 West 50th Street. \href{https://broadwaygoeswrong.com/tickets.php}{Official show details}. Take the subway straight to St. Joseph's afterward.
+\end{refcard}
+
+
+\newpage
+\section*{Reference: Three Churches for Mass}
+\textbf{Checked 20 September 2026.} All three are Catholic churches. Sunday times below are published regular schedules, not date-specific Christmas-week confirmations. January 1 remains provisional; recheck parish holiday notices before booking around it.
+\begin{refcard}[massred]{27 December --- St. Patrick's Cathedral, 13:00}
+Fifth Avenue between 50th and 51st Streets. English Sunday Mass with music; the cathedral advises allowing about one hour for Sunday Mass. Arrive around 12:45.\\
+\href{https://www.saintpatrickscathedral.org/faqs}{Official Mass schedule and visitor information}. Telephone: 212-753-2261.
+\end{refcard}
+\begin{refcard}[massred]{1 January --- St. Francis of Assisi, noon PROVISIONAL}
+135 West 31st Street. The regular weekday schedule lists noon, and the parish's Mass-intention document lists noon for January 1, 2026. Neither confirms January 1, 2027. Recheck the specific New Year's Day schedule and adjust the matinee pairing if necessary.\\
+\href{https://stfrancisnyc.org/mass-times/}{Official regular Mass schedule}; \href{https://stfrancisnyc.org/wp-content/uploads/2025/03/2025-Weekly-Mass-Intentions-UPDATED-3.6.pdf}{historical January 1, 2026 listing}. Telephone: 212-736-8500.
+\end{refcard}
+\begin{refcard}[massred]{3 January --- St. Joseph's, Greenwich Village, 18:00}
+371 Sixth Avenue at Washington Place. The parish publishes a Sunday 18:00 Mass with contemporary music. Arrive around 17:45; dinner follows nearby.\\
+\href{https://www.stjosephgv.nyc/mass-confession-times}{Official Mass and confession schedule}. Telephone: 212-741-1274.
+\end{refcard}
+
+
+\newpage
+\section*{Transport: Airport Transfers for Five}
+\textbf{Recommended balance: AirTrain + A train.} Your hotel is beside Canal St A/C/E, so travelling via Howard Beach avoids a detour into Midtown and a second interchange. All five travellers are budgeted at full fare. Prices checked 20 September 2026; recheck before travel. Journey ranges below are planning estimates from terminal public arrivals to the hotel, excluding immigration/baggage, not live journey predictions.
+\begin{refcard}[flightblue]{Default --- Howard Beach AirTrain + A train}
+\textbf{Group total: \$41.75 one way / \$83.50 return before subway fare caps.} Allow about 75--100 minutes. From T8 take AirTrain to Howard Beach, then Manhattan/Inwood-bound A to Canal St and walk 2--4 minutes to Sheraton Tribeca. One change of train. Returning, take a \textbf{Far Rockaway-bound A}; Lefferts Boulevard trains do not reach Howard Beach.\\
+Canal St A/C/E has \textbf{stairs and no street-to-platform elevator}. Everyone must be able to manage their luggage. For step-free arrival, an E train to World Trade Center plus a longer walk is an alternative; check elevator status. A suitably sized taxi is the easier luggage option.
+\end{refcard}
+\begin{refcard}[tealc]{How to pay --- AirTrain and subway have different group rules}
+\textbf{AirTrain: use ONE contactless card/device for all five taps within five minutes.} Current group fare: \$8.75 + four at \$4.50 = \$26.75. Pay at the Howard Beach or Jamaica gates; the terminal ride itself has no separate charge. The same payment method has a 15-minute AirTrain reuse restriction afterward.\\
+\textbf{Subway: each person uses their OWN consistent card/device or OMNY card.} Five full fares are \$15, making the journey total \$41.75. Do not try five subway taps on the AirTrain group card: city OMNY group rules differ. This arrangement also lets each person earn their own city fare cap.
+\end{refcard}
+\begin{refcard}[navy]{Alternatives --- choose using live service, not train speed alone}
+\textbf{AirTrain to Jamaica + E to Canal: \$41.75 for five.} Allow about 85--110 minutes. Take WORLD TRADE CENTER-bound E from Sutphin Blvd--Archer Av--JFK Airport. Useful if the A route is disrupted; still only one interchange.\\
+\textbf{AirTrain + LIRR to Penn + subway to Canal: \$68 off-peak / \$78 peak for five.} Allow about 65--90 minutes with a favourable connection. Buy five Jamaica--Penn CityTickets in TrainTime (\$5.25 off-peak or \$7.25 peak each) and activate before boarding; then downtown A/C/E from Penn's Eighth Avenue side. The extra interchange can erase the time saving. Saturday arrival is off-peak; weekday departures from Penn at/after 16:00 are generally peak.\\
+\textbf{Taxi: comfort backup.} JFK--Manhattan yellow-cab base fare is \$70, plus applicable surcharges, tolls and tip. Ask the official dispatcher for a vehicle licensed for all five passengers \emph{and} their luggage. Do not assume a standard car fits; an XL/van app quote may differ. Road time and queues vary substantially.
+\end{refcard}
+{\footnotesize Sources: \href{https://www.jfkairport.com/transportation/airtrain}{JFK AirTrain and group fares}; \href{https://www.mta.info/guides/airports/jfk}{MTA airport connections}; \href{https://www.mta.info/fares-tolls/lirr-metro-north}{LIRR CityTicket}; \href{https://www.nyc.gov/site/tlc/passengers/taxi-fare.page}{NYC taxi fares}.}
+
+\newpage
+\section*{Transport: Getting Around New York}
+\textbf{Use the right Canal Street station.} Several separate stations have the same name. They are not interchangeable and do not all connect underground. All daily travel estimates include walking and a reasonable wait, with extra time before booked events.
+\begin{refcard}[navy]{Your three station choices from Sheraton Tribeca}
+\textbf{Canal St A/C/E --- Sixth Avenue / West Broadway: about 2--4 minutes.} Default for Penn Station, Natural History and JFK. A is express; C/E are local. E does not go to the Natural History Museum.\\
+\textbf{Canal St 1 --- Varick Street: about 3--5 minutes.} Best simple subway route to South Ferry / Battery Park. Separate from A/C/E.\\
+\textbf{Canal St 6 / N/Q/R/W complex --- Lafayette / Broadway: about 10--12 minutes east.} Use the 6 for Grand Central and the Guggenheim, and N/R for the Day 8 Central Park return. Follow the specific line signs inside. No Q service at 49 St.
+\end{refcard}
+\begin{refcard}[tealc]{Pay once per journey; let each traveller earn their own cap}
+City subway/local bus fare is \$3 per person (\$15 for five), capped at \$35 per person in a rolling seven-day period using the same personal payment method. Keep each person on the same card or device throughout; a phone, watch and physical card track separately even if linked to one account.\\
+Subway changes inside the paid area do not require another fare. For the Met's C-to-M79-SBS journey, tap the same personal card/device on the bus within two hours for the free transfer. AirTrain and LIRR are separate from the subway cap. A loaded OMNY card is useful for anyone without a contactless card/device. Do not buy a weekly pass in advance.
+\end{refcard}
+\begin{refcard}[navy]{Daily route choices}
+\textbf{Midtown / Rockettes:} E between Canal and 5 Av/53 St; short walks at both ends.\\
+\textbf{Natural History, zoo \& Century 21:} direct C to 81 St. If visiting the zoo, take the downtown R from 5 Av/59 St to Cortlandt St afterward. Otherwise take the C from 81 St to Chambers St.\\
+\textbf{Grand Central:} direct 6 from Canal/Lafayette. From Empire State, walk to Penn and use A/C/E home.\\
+\textbf{Met:} C to 81 St, then M79-SBS east across the park; check the current bus stop. In good weather, walking across the park instead takes about 25--35 minutes from the station.\\
+\textbf{Dyker Heights:} R outbound from Court St to 86 St plus a 25--30 minute walk. Return via D from 79 St/New Utrecht Ave to W 4 St, then downtown A/C/E to Canal.\\
+\textbf{Guggenheim / Times Square / Greenwich Village:} 6 to 86 St, then 4/5/6 via Grand Central with 7 or S to Times Square. After the play, use the downtown C/E at 50 St for W 4 St.
+\end{refcard}
+\textbf{Before each longer trip:} check the MTA app for planned work and live directions. December holiday/weekend routes are not guaranteed by the regular line maps. Use TrainTime for LIRR and JFK's site for AirTrain. For New Year's Eve, allow extra time on the walk to Pier 36. Heathrow: confirm through-ticket/baggage arrangements and Boxing Day transfer service with the airlines.
+
+{\footnotesize Sources: \href{https://www.mta.info/fares-tolls/subway-bus}{MTA fares/transfers}; \href{https://omny.info/how-omny-works}{OMNY payment methods}; \href{https://www.mta.info/maps/subway-line-maps}{MTA line maps}; \href{https://www.mta.info/schedules/bus/m79-sbs}{M79-SBS}; \href{https://www.heathrow.com/connecting-flights}{Heathrow connections}; \href{https://www.heathrow.com/content/dam/heathrow/web/common/documents/transport/Heathrow-free-travel-map.pdf}{Heathrow free transfer map}.}
+
+\end{document}

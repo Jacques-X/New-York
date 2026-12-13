@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#152d4f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="NYC Trip">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>New York · 26 Dec – 5 Jan</title>
+<meta name="description" content="Family winter trip to New York: day-by-day itinerary, transit, Mass times and bookings.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{
+  --bg:#f6f4ef; --ink:#1c2a3d; --muted:#5d6b7e; --line:#dcd7cb; --card:#ffffff; --bar:#152d4f; --onbar:#ffffff;
+  --navy:#152d4f; --massred:#862024; --flightblue:#20689e; --foodorange:#b6621c; --showpurple:#652d8a; --tealc:#0d7065;
+  --accent:#d9a066; --now:#e8f1ff; --radius:16px;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --sans:ui-sans-serif,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --safeb:env(safe-area-inset-bottom,0px); --safet:env(safe-area-inset-top,0px);
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0b1320; --ink:#e7ebf2; --muted:#9aa7ba; --line:#243249; --card:#142038; --bar:#0f1b30; --now:#1a2e50;
+  --navy:#8fb3e6; --massred:#e07a7e; --flightblue:#69b2e8; --foodorange:#eba064; --showpurple:#b98ae0; --tealc:#52c2b2}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 var(--sans);overscroll-behavior-y:none}
+a{color:var(--flightblue)}
+/* ---- app bar ---- */
+.top{position:sticky;top:0;z-index:30;background:var(--bar);color:var(--onbar);padding-top:var(--safet)}
+.top .t{max-width:760px;margin:0 auto;padding:10px 16px 4px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.top h1{margin:0;font:800 22px/1 var(--sans);letter-spacing:-.01em}
+.top .sub{font-size:12px;opacity:.75;letter-spacing:.04em}
+.top button{white-space:nowrap;background:rgba(255,255,255,.14);color:var(--onbar);border:0;border-radius:999px;font:600 13px var(--sans);padding:9px 14px;min-height:40px}
+.chips{max-width:760px;margin:0 auto;display:flex;gap:8px;overflow-x:auto;padding:8px 16px 12px;scrollbar-width:none;scroll-snap-type:x proximity}
+.chips::-webkit-scrollbar{display:none}
+.chips[hidden]{display:none}
+.chips a{flex:none;scroll-snap-align:center;min-width:56px;min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  text-decoration:none;color:var(--onbar);background:rgba(255,255,255,.1);border-radius:14px;padding:6px 12px;line-height:1.15}
+.chips a small{font-size:11px;opacity:.8;text-transform:uppercase;letter-spacing:.06em}
+.chips a b{font-size:18px}
+#chips-info a{flex-direction:row;font-weight:600;font-size:14px;min-width:0;min-height:44px;padding:8px 16px}
+.chips a.on{background:var(--accent);color:#1c2a3d}
+.chips a.today:not(.on){outline:2px solid var(--accent);outline-offset:-2px}
+/* ---- status banner ---- */
+.status{max-width:760px;margin:12px auto 0;padding:0 16px}
+.status .box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px;font-size:15px;display:flex;gap:12px;align-items:center;justify-content:space-between}
+.status b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.status .btn{flex:none;background:var(--navy);color:var(--bg);border:0;border-radius:999px;font:700 13px var(--sans);padding:10px 14px;min-height:40px}
+/* ---- panels ---- */
+main{max-width:760px;margin:0 auto;padding:6px 16px calc(96px + var(--safeb))}
+.js .panel{display:none}.js .panel.on{display:block}
+.panel>header,.panel>h2{margin-top:14px}
+.panel>header{display:flex;gap:12px;align-items:center;padding:4px 0 12px}
+.badge{flex:none;background:var(--navy);color:var(--bg);font-weight:700;font-size:13px;padding:7px 12px;border-radius:999px}
+.panel h2{font:700 24px/1.2 var(--serif);margin:0;color:var(--navy)}
+.panel.info>h2{padding-bottom:10px}
+.date{margin:2px 0 0;font-size:14px;color:var(--muted)}
+.timeline{display:flex;flex-direction:column}
+.ev{display:flex;gap:12px;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:var(--radius);padding:12px 12px 12px 10px;margin:6px 0;position:relative}
+.ev.now{background:var(--now);box-shadow:0 0 0 2px var(--accent)}
+.ev.next{box-shadow:0 0 0 2px var(--line)}
+.ev.now:before{content:"NOW";position:absolute;top:-9px;right:12px;background:var(--accent);color:#1c2a3d;font:800 10px var(--sans);letter-spacing:.1em;padding:2px 8px;border-radius:999px}
+.ev.next:before{content:"NEXT";position:absolute;top:-9px;right:12px;background:var(--navy);color:var(--bg);font:800 10px var(--sans);letter-spacing:.1em;padding:2px 8px;border-radius:999px}
+.evb{flex:1;min-width:0}
+.ev h3{font:600 19px/1.3 var(--serif);margin:3px 0 0}
+.ev p{margin:6px 0 0;font-size:15px;color:var(--muted)}
+.evt{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.time{font:700 13px var(--sans);letter-spacing:.04em;text-transform:uppercase;color:var(--c)}
+.tag{font-size:12px;color:var(--muted);text-align:right}
+.acts{margin-top:10px;display:flex;gap:8px}
+.map{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);font:700 14px var(--sans);text-decoration:none;color:var(--flightblue)}
+.chk{flex:none;width:30px;height:30px;margin-top:2px;border-radius:50%;border:2px solid var(--line);background:transparent;padding:0;position:relative}
+.chk[aria-pressed="true"]{background:var(--tealc);border-color:var(--tealc)}
+.chk[aria-pressed="true"]:after{content:"";position:absolute;left:9px;top:4px;width:7px;height:13px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg)}
+.ev.done{opacity:.55}.ev.done h3{text-decoration:line-through}
+.c-navy{--c:var(--navy)}.c-massred{--c:var(--massred)}.c-flightblue{--c:var(--flightblue)}
+.c-foodorange{--c:var(--foodorange)}.c-showpurple{--c:var(--showpurple)}.c-tealc{--c:var(--tealc)}
+.trw{margin:0 0 0 18px;padding:0 0 4px 16px;border-left:3px dotted var(--line);font-size:14px;color:var(--muted)}
+.tr{font-size:14px;color:var(--muted)}
+.dirrow{padding:0 0 8px}
+.tr summary{cursor:pointer;list-style:none;display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;padding:10px 0;min-height:44px;position:relative}
+.tr summary::-webkit-details-marker{display:none}
+.tr summary:after{content:"＋";position:absolute;right:0;top:8px;font-size:18px;color:var(--muted)}
+.tr[open] summary:after{content:"－"}
+.ttime{font-weight:700;color:var(--ink)}.troute{font-style:italic;flex:1 1 60%;padding-right:26px}.tmeta{font-weight:700;color:var(--ink);flex-basis:100%}
+.dir{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;background:var(--navy);color:var(--bg);font:700 14px var(--sans);text-decoration:none;margin:2px 0}
+.tr p{margin:0 0 12px;font-size:14px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.pager{display:flex;gap:10px;margin:22px 0 0}
+.pager a{flex:1;text-align:center;padding:14px;border-radius:14px;background:var(--card);border:1px solid var(--line);font-weight:700;color:var(--navy);cursor:pointer;min-height:48px}
+.card{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--c);border-radius:var(--radius);padding:2px 16px 14px;margin:14px 0}
+.card h3{font:600 18px/1.3 var(--serif);margin:12px 0 8px;color:var(--c)}
+.card p{margin:8px 0;font-size:16px}.card ul{margin:8px 0;padding-left:20px;font-size:16px}.card li{margin:7px 0}
+.lead{font-size:16px}.src{font-size:12px;color:var(--muted)}
+.tbl{overflow-x:auto;margin:10px 0}
+table{border-collapse:collapse;font-size:14px;width:100%}
+th,td{text-align:left;padding:8px 12px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}
+th{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.ess a.big{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:14px;background:var(--navy);color:var(--bg);font-weight:700;text-decoration:none;margin:10px 0}
+.foot{max-width:760px;margin:10px auto 0;padding:0 16px 24px;color:var(--muted);font-size:12px;text-align:center}
+/* ---- bottom tab bar ---- */
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--card);border-top:1px solid var(--line);padding-bottom:var(--safeb)}
+.tabs .in{max-width:760px;margin:0 auto;display:flex}
+.tabs button{flex:1;background:none;border:0;padding:10px 4px 9px;min-height:58px;font:700 12px var(--sans);color:var(--muted);display:flex;flex-direction:column;align-items:center;gap:3px}
+.tabs button svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tabs button.on{color:var(--navy)}
+.nojs .tabs,.nojs .status,.nojs .chips{display:none}
+.offline{display:none;background:var(--accent);color:#1c2a3d;text-align:center;font:700 12px var(--sans);padding:4px}
+.is-offline .offline{display:block}
+@media(min-width:760px){body{font-size:16px}}
+@media print{
+  .top,.tabs,.status,.acts,.pager,.chk{display:none!important}
+  .panel{display:block!important;break-before:page}.ev,.card{break-inside:avoid}
+  .tr>p{display:block}body{background:#fff;color:#000}
+}
+</style>
+<script>document.documentElement.className='js'</script>
+</head>
+<body>
+<div class="offline">Offline — showing the saved copy</div>
+<div class="top">
+  <div class="t"><div><h1>New York</h1><div class="sub">26 Dec – 5 Jan · Sheraton Tribeca</div></div>
+  <button id="notes" type="button">Show notes</button></div>
+  <nav class="chips" id="chips-trip" aria-label="Days">%%CHIPS_TRIP%%</nav>
+  <nav class="chips" id="chips-info" aria-label="Info" hidden>%%CHIPS_INFO%%</nav>
+</div>
+<div class="status" id="status" hidden></div>
+<main id="main">
+%%PANELS%%
+<section class="panel info ess" id="essentials" data-tab="info">
+  <h2>Essentials</h2>
+  <section class="card c-tealc"><h3>Hotel — Sheraton Tribeca</h3>
+    <p>370 Canal Street, Manhattan. Beside the Canal St A/C/E station (Sixth Ave / West Broadway).</p>
+    <a class="big" style="display:flex" href="https://www.google.com/maps/search/?api=1&amp;query=Sheraton+Tribeca+370+Canal+Street+New+York" target="_blank" rel="noopener">Open hotel in Maps</a>
+  </section>
+  <section class="card c-massred"><h3>Numbers</h3>
+    <p><strong>Emergency:</strong> <a href="tel:911">911</a><br><strong>NYC services &amp; non-emergency:</strong> <a href="tel:311">311</a></p>
+  </section>
+  <section class="card c-navy"><h3>Using this on the go</h3>
+    <ul><li>Tap the circle on a stop to mark it done.</li><li>Tap <strong>Map</strong> on a stop to open it in Maps.</li><li>Tap a travel line for route details.</li><li>Swipe left or right to change day.</li><li>After the first load the app works offline. Add it to your Home Screen (Share → Add to Home Screen).</li></ul>
+  </section>
+</section>
+</main>
+<div class="foot">Times, prices and schedules are planning estimates: confirm bookings before travel.</div>
+<nav class="tabs"><div class="in">
+  <button id="tab-trip" class="on" type="button"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>Trip</button>
+  <button id="tab-today" type="button"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Today</button>
+  <button id="tab-info" type="button"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>Info</button>
+</div></nav>
+<script>
+(function(){
+  var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+  var panels=$$('.panel'),byId={};panels.forEach(function(p){byId[p.id]=p});
+  var tripIds=panels.filter(function(p){return p.dataset.tab==='trip'}).map(function(p){return p.id});
+  var cur=null,LS={get:function(k){try{return localStorage.getItem(k)}catch(e){return null}},set:function(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+
+  /* New York clock */
+  function nyNow(){
+    var f=new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+    var o={};f.formatToParts(new Date()).forEach(function(p){o[p.type]=p.value});
+    return {date:o.year+'-'+o.month+'-'+o.day,min:(+o.hour)*60+(+o.minute)};
+  }
+  function toMin(s){var a=s.split(':');return (+a[0])*60+(+a[1])}
+  function todayId(){var d=nyNow().date;for(var i=0;i<tripIds.length;i++){if(byId[tripIds[i]].dataset.date===d)return tripIds[i]}return null}
+
+  /* navigation */
+  function show(id,opt){
+    if(!byId[id])id=tripIds[0];
+    cur=id;var p=byId[id],tab=p.dataset.tab;
+    panels.forEach(function(x){x.classList.toggle('on',x===p)});
+    $('#chips-trip').hidden=tab!=='trip';$('#chips-info').hidden=tab!=='info';
+    $('#tab-trip').classList.toggle('on',tab==='trip'&&!(opt&&opt.today));
+    $('#tab-today').classList.toggle('on',!!(opt&&opt.today));
+    $('#tab-info').classList.toggle('on',tab==='info');
+    $$('.chips a').forEach(function(a){a.classList.toggle('on',a.dataset.id===id)});
+    var on=$('.chips:not([hidden]) a.on');if(on)on.parentNode.scrollTo({left:on.offsetLeft-on.parentNode.clientWidth/2+on.clientWidth/2,behavior:'auto'});
+    $('#status').hidden=tab!=='trip';
+    if(!(opt&&opt.noHash)){try{history.replaceState(null,'','#'+id)}catch(e){}}
+    LS.set('nyLast',id);window.scrollTo(0,0);mark();
+  }
+  $$('.chips a').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();show(a.dataset.id)})});
+  $$('.pager a').forEach(function(a){a.addEventListener('click',function(){step(+a.dataset.dir)})});
+  function step(d){var i=tripIds.indexOf(cur);if(i<0)return;var n=i+d;if(n>=0&&n<tripIds.length)show(tripIds[n])}
+  $('#tab-trip').addEventListener('click',function(){var l=LS.get('nyLast');show(tripIds.indexOf(cur)>=0?cur:(tripIds.indexOf(l)>=0?l:(todayId()||tripIds[0])))});
+  $('#tab-today').addEventListener('click',function(){show(todayId()||tripIds[0],{today:true})});
+  $('#tab-info').addEventListener('click',function(){show(byId[cur]&&byId[cur].dataset.tab==='info'?cur:'essentials')});
+
+  /* swipe between days */
+  var sx=0,sy=0,ok=false;
+  document.addEventListener('touchstart',function(e){var t=e.touches[0];sx=t.clientX;sy=t.clientY;ok=!e.target.closest('.tbl,.chips,.top')},{passive:true});
+  document.addEventListener('touchend',function(e){if(!ok)return;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;
+    if(Math.abs(dx)>70&&Math.abs(dx)>Math.abs(dy)*1.8){step(dx<0?1:-1)}},{passive:true});
+
+  /* now / next + banner */
+  function mark(){
+    $$('.ev').forEach(function(e){e.classList.remove('now','next')});
+    var st=$('#status'),n=nyNow(),p=byId[cur];if(!p||p.dataset.tab!=='trip')return;
+    var tid=todayId();$$('#chips-trip a').forEach(function(a){a.classList.toggle('today',a.dataset.id===tid)});
+    var first=tripIds[0],last=tripIds[tripIds.length-1];
+    var html='';
+    if(p.dataset.date===n.date){
+      var evs=$$('.ev',p).filter(function(e){return e.dataset.s}),nowEl=null,nextEl=null;
+      evs.forEach(function(e){var s=toMin(e.dataset.s),en=e.dataset.e?toMin(e.dataset.e):s+45;
+        if(en<s)en+=24*60;
+        if(n.min>=s&&n.min<en)nowEl=e;else if(s>n.min&&!nextEl)nextEl=e});
+      if(nowEl)nowEl.classList.add('now');if(nextEl)nextEl.classList.add('next');
+      var t=nowEl||nextEl;
+      html='<div class="box"><div><b>Today in New York</b>'+(nowEl?'Now: ':(nextEl?'Next: ':'Done for today'))+(t?t.querySelector('h3').textContent:'')+'</div>'+(t?'<button class="btn" id="jump" type="button">Jump</button>':'')+'</div>';
+    }else{
+      var d1=new Date(byId[first].dataset.date+'T00:00:00Z'),dn=new Date(n.date+'T00:00:00Z'),days=Math.round((d1-dn)/864e5);
+      if(days>0)html='<div class="box"><div><b>Countdown</b>'+days+' day'+(days>1?'s':'')+' until Day 1 (Sat 26 Dec)</div></div>';
+      else if(tid)html='<div class="box"><div><b>Today is Day '+tid.replace('day-','')+'</b>You are viewing another day</div><button class="btn" id="jump2" type="button">Go to today</button></div>';
+    }
+    st.innerHTML=html;
+    var j=$('#jump');if(j)j.addEventListener('click',function(){var t=$('.ev.now',p)||$('.ev.next',p);if(t)t.scrollIntoView({block:'center',behavior:'smooth'})});
+    var j2=$('#jump2');if(j2)j2.addEventListener('click',function(){show(tid,{today:true})});
+  }
+  setInterval(mark,60000);document.addEventListener('visibilitychange',function(){if(!document.hidden)mark()});
+
+  /* done checks */
+  var done={};try{done=JSON.parse(LS.get('nyDone')||'{}')}catch(e){}
+  $$('.ev').forEach(function(e){var b=$('.chk',e),k=e.dataset.k;
+    function ap(){var v=!!done[k];e.classList.toggle('done',v);b.setAttribute('aria-pressed',v)}
+    ap();b.addEventListener('click',function(){if(done[k])delete done[k];else done[k]=1;LS.set('nyDone',JSON.stringify(done));ap()})});
+
+  /* transit notes toggle */
+  var notes=false;$('#notes').addEventListener('click',function(){notes=!notes;
+    $$('details.tr').forEach(function(d){d.open=notes});this.textContent=notes?'Hide notes':'Show notes'});
+  window.addEventListener('beforeprint',function(){$$('details.tr').forEach(function(d){d.open=true})});
+
+  /* start */
+  var h=location.hash.slice(1),start=byId[h]?h:(todayId()||(byId[LS.get('nyLast')]?LS.get('nyLast'):tripIds[0]));
+  show(start,{noHash:!byId[h],today:!byId[h]&&start===todayId()});
+  window.addEventListener('hashchange',function(){var x=location.hash.slice(1);if(byId[x]&&x!==cur)show(x,{noHash:true})});
+
+  /* offline */
+  function net(){document.documentElement.classList.toggle('is-offline',!navigator.onLine)}
+  window.addEventListener('online',net);window.addEventListener('offline',net);net();
+  if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('sw.js').catch(function(){})}
+})();
+</script>
+</body>
+</html>
